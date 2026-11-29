@@ -2068,7 +2068,8 @@
           "checkedAt": "2026-11-28T22:04:14.885Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         }
-      ]
+      ],
+      "error": true
     },
     "2026-11-30": {
       "checkedAt": "2026-11-28T20:55:57.690Z",
@@ -3286,158 +3287,15 @@
           "checkedAt": "2026-11-28T20:55:55.687Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         }
-      ]
+      ],
+      "error": true
     }
   },
   "weather": {
     "吉安鄉": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001505",
-      "checkedAt": "2026-11-28T22:04:21.349Z",
+      "checkedAt": "2026-11-29T15:05:41.652Z",
       "hours": [
-        {
-          "date": "2026-11-29",
-          "time": "05:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "06:00",
-          "temperature": "15",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "07:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "08:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "09:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "10:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "11:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "12:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "13:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "15:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "16:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "18:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "20:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "21:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "22:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
         {
           "date": "2026-11-29",
           "time": "23:00",
@@ -3451,7 +3309,7 @@
           "time": "00:00",
           "temperature": "17",
           "rain": "10%",
-          "description": "晴",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
@@ -3459,15 +3317,15 @@
           "time": "01:00",
           "temperature": "17",
           "rain": "10%",
-          "description": "晴",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
           "date": "2026-11-30",
           "time": "02:00",
-          "temperature": "17",
+          "temperature": "16",
           "rain": "10%",
-          "description": "晴",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
@@ -3497,7 +3355,23 @@
         {
           "date": "2026-11-30",
           "time": "06:00",
+          "temperature": "15",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "07:00",
           "temperature": "16",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "08:00",
+          "temperature": "18",
           "rain": "10%",
           "description": "晴",
           "wind": "2 級"
@@ -3512,8 +3386,40 @@
         },
         {
           "date": "2026-11-30",
+          "time": "10:00",
+          "temperature": "22",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "11:00",
+          "temperature": "23",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
           "time": "12:00",
           "temperature": "23",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "13:00",
+          "temperature": "23",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "14:00",
+          "temperature": "22",
           "rain": "10%",
           "description": "晴",
           "wind": "2 級"
@@ -3528,15 +3434,63 @@
         },
         {
           "date": "2026-11-30",
-          "time": "18:00",
-          "temperature": "20",
+          "time": "16:00",
+          "temperature": "21",
           "rain": "10%",
           "description": "晴",
           "wind": "2 級"
         },
         {
           "date": "2026-11-30",
+          "time": "17:00",
+          "temperature": "21",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "18:00",
+          "temperature": "20",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "19:00",
+          "temperature": "20",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "20:00",
+          "temperature": "20",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
           "time": "21:00",
+          "temperature": "19",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "22:00",
+          "temperature": "19",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "23:00",
           "temperature": "19",
           "rain": "10%",
           "description": "晴",
@@ -3596,7 +3550,7 @@
           "temperature": "22",
           "rain": "20%",
           "description": "晴",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2026-12-01",
@@ -3610,6 +3564,54 @@
           "date": "2026-12-02",
           "time": "00:00",
           "temperature": "20",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "03:00",
+          "temperature": "20",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "06:00",
+          "temperature": "19",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "09:00",
+          "temperature": "23",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "12:00",
+          "temperature": "27",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "15:00",
+          "temperature": "25",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "18:00",
+          "temperature": "23",
           "rain": "20%",
           "description": "晴",
           "wind": "2 級"
@@ -3618,144 +3620,8 @@
     },
     "瑞穗鄉": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001509",
-      "checkedAt": "2026-11-28T22:04:24.764Z",
+      "checkedAt": "2026-11-29T15:05:44.510Z",
       "hours": [
-        {
-          "date": "2026-11-29",
-          "time": "06:00",
-          "temperature": "15",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "07:00",
-          "temperature": "15",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "08:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "09:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "10:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "11:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "12:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "13:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "15:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "16:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "18:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:00",
-          "temperature": "15",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "20:00",
-          "temperature": "15",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "21:00",
-          "temperature": "15",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "22:00",
-          "temperature": "15",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
         {
           "date": "2026-11-29",
           "time": "23:00",
@@ -3767,17 +3633,17 @@
         {
           "date": "2026-11-30",
           "time": "00:00",
-          "temperature": "14",
+          "temperature": "15",
           "rain": "10%",
-          "description": "多雲",
+          "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2026-11-30",
           "time": "01:00",
-          "temperature": "14",
+          "temperature": "15",
           "rain": "10%",
-          "description": "多雲",
+          "description": "陰",
           "wind": "2 級"
         },
         {
@@ -3785,7 +3651,7 @@
           "time": "02:00",
           "temperature": "14",
           "rain": "10%",
-          "description": "多雲",
+          "description": "陰",
           "wind": "2 級"
         },
         {
@@ -3793,7 +3659,7 @@
           "time": "03:00",
           "temperature": "14",
           "rain": "10%",
-          "description": "晴",
+          "description": "多雲",
           "wind": "≤1 級"
         },
         {
@@ -3801,7 +3667,7 @@
           "time": "04:00",
           "temperature": "14",
           "rain": "10%",
-          "description": "晴",
+          "description": "多雲",
           "wind": "≤1 級"
         },
         {
@@ -3809,13 +3675,29 @@
           "time": "05:00",
           "temperature": "13",
           "rain": "10%",
-          "description": "晴",
+          "description": "多雲",
           "wind": "≤1 級"
         },
         {
           "date": "2026-11-30",
           "time": "06:00",
           "temperature": "13",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "07:00",
+          "temperature": "14",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "08:00",
+          "temperature": "15",
           "rain": "10%",
           "description": "晴",
           "wind": "≤1 級"
@@ -3830,11 +3712,43 @@
         },
         {
           "date": "2026-11-30",
+          "time": "10:00",
+          "temperature": "21",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "11:00",
+          "temperature": "22",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
           "time": "12:00",
           "temperature": "23",
           "rain": "10%",
           "description": "晴",
-          "wind": "≤1 級"
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "13:00",
+          "temperature": "22",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "14:00",
+          "temperature": "22",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
         },
         {
           "date": "2026-11-30",
@@ -3846,15 +3760,63 @@
         },
         {
           "date": "2026-11-30",
-          "time": "18:00",
+          "time": "16:00",
+          "temperature": "20",
+          "rain": "10%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "17:00",
           "temperature": "19",
           "rain": "10%",
           "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "18:00",
+          "temperature": "19",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "19:00",
+          "temperature": "18",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "20:00",
+          "temperature": "18",
+          "rain": "10%",
+          "description": "晴",
           "wind": "≤1 級"
         },
         {
           "date": "2026-11-30",
           "time": "21:00",
+          "temperature": "18",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "22:00",
+          "temperature": "18",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "23:00",
           "temperature": "17",
           "rain": "10%",
           "description": "晴",
@@ -3871,7 +3833,7 @@
         {
           "date": "2026-12-01",
           "time": "03:00",
-          "temperature": "16",
+          "temperature": "17",
           "rain": "20%",
           "description": "晴",
           "wind": "≤1 級"
@@ -3887,7 +3849,7 @@
         {
           "date": "2026-12-01",
           "time": "09:00",
-          "temperature": "19",
+          "temperature": "20",
           "rain": "20%",
           "description": "晴",
           "wind": "≤1 級"
@@ -3906,7 +3868,7 @@
           "temperature": "24",
           "rain": "20%",
           "description": "多雲",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-01",
@@ -3919,7 +3881,7 @@
         {
           "date": "2026-12-01",
           "time": "21:00",
-          "temperature": "19",
+          "temperature": "20",
           "rain": "20%",
           "description": "多雲",
           "wind": "≤1 級"
@@ -3930,158 +3892,62 @@
           "temperature": "19",
           "rain": "20%",
           "description": "晴",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-02",
           "time": "03:00",
+          "temperature": "19",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "06:00",
           "temperature": "18",
           "rain": "20%",
           "description": "晴",
           "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "09:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "12:00",
+          "temperature": "27",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "15:00",
+          "temperature": "26",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "18:00",
+          "temperature": "22",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
         }
       ]
     },
     "花蓮市": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001501",
-      "checkedAt": "2026-11-28T22:04:27.368Z",
+      "checkedAt": "2026-11-29T15:05:47.270Z",
       "hours": [
-        {
-          "date": "2026-11-29",
-          "time": "06:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "3 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "07:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "3 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "08:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "3 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "09:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "3 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "10:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "3 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "11:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "晴",
-          "wind": "3 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "12:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "13:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "14:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "15:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "16:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "17:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "18:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "19:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "20:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "21:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-11-29",
-          "time": "22:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
         {
           "date": "2026-11-29",
           "time": "23:00",
@@ -4095,7 +3961,7 @@
           "time": "00:00",
           "temperature": "18",
           "rain": "10%",
-          "description": "晴",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
@@ -4103,15 +3969,15 @@
           "time": "01:00",
           "temperature": "18",
           "rain": "10%",
-          "description": "晴",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
           "date": "2026-11-30",
           "time": "02:00",
-          "temperature": "18",
+          "temperature": "17",
           "rain": "10%",
-          "description": "晴",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
@@ -4148,6 +4014,22 @@
         },
         {
           "date": "2026-11-30",
+          "time": "07:00",
+          "temperature": "17",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "08:00",
+          "temperature": "19",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
           "time": "09:00",
           "temperature": "21",
           "rain": "10%",
@@ -4156,7 +4038,39 @@
         },
         {
           "date": "2026-11-30",
+          "time": "10:00",
+          "temperature": "22",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "11:00",
+          "temperature": "23",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
           "time": "12:00",
+          "temperature": "23",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "13:00",
+          "temperature": "23",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "14:00",
           "temperature": "23",
           "rain": "10%",
           "description": "晴",
@@ -4172,7 +4086,15 @@
         },
         {
           "date": "2026-11-30",
-          "time": "18:00",
+          "time": "16:00",
+          "temperature": "22",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "17:00",
           "temperature": "21",
           "rain": "10%",
           "description": "晴",
@@ -4180,7 +4102,47 @@
         },
         {
           "date": "2026-11-30",
+          "time": "18:00",
+          "temperature": "21",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "19:00",
+          "temperature": "21",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "20:00",
+          "temperature": "20",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-11-30",
           "time": "21:00",
+          "temperature": "20",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "22:00",
+          "temperature": "20",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "23:00",
           "temperature": "20",
           "rain": "10%",
           "description": "晴",
@@ -4198,7 +4160,7 @@
           "date": "2026-12-01",
           "time": "03:00",
           "temperature": "19",
-          "rain": "10%",
+          "rain": "20%",
           "description": "晴",
           "wind": "2 級"
         },
@@ -4206,7 +4168,7 @@
           "date": "2026-12-01",
           "time": "06:00",
           "temperature": "19",
-          "rain": "10%",
+          "rain": "20%",
           "description": "晴",
           "wind": "2 級"
         },
@@ -4214,15 +4176,15 @@
           "date": "2026-12-01",
           "time": "09:00",
           "temperature": "22",
-          "rain": "10%",
+          "rain": "20%",
           "description": "晴",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-01",
           "time": "12:00",
           "temperature": "25",
-          "rain": "10%",
+          "rain": "20%",
           "description": "晴",
           "wind": "2 級"
         },
@@ -4230,7 +4192,7 @@
           "date": "2026-12-01",
           "time": "15:00",
           "temperature": "24",
-          "rain": "10%",
+          "rain": "20%",
           "description": "晴",
           "wind": "2 級"
         },
@@ -4238,7 +4200,7 @@
           "date": "2026-12-01",
           "time": "18:00",
           "temperature": "23",
-          "rain": "10%",
+          "rain": "20%",
           "description": "晴",
           "wind": "2 級"
         },
@@ -4246,22 +4208,62 @@
           "date": "2026-12-01",
           "time": "21:00",
           "temperature": "21",
-          "rain": "10%",
+          "rain": "20%",
           "description": "晴",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-02",
           "time": "00:00",
           "temperature": "21",
-          "rain": "10%",
+          "rain": "20%",
           "description": "晴",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-02",
           "time": "03:00",
           "temperature": "20",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "06:00",
+          "temperature": "20",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "09:00",
+          "temperature": "23",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "12:00",
+          "temperature": "26",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "15:00",
+          "temperature": "25",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "18:00",
+          "temperature": "24",
           "rain": "10%",
           "description": "晴",
           "wind": "2 級"
@@ -4269,10 +4271,29 @@
       ]
     }
   },
-  "attemptedAt": "2026-11-28T22:02:55.978Z",
-  "errors": [],
+  "attemptedAt": "2026-11-29T14:57:24.137Z",
+  "errors": [
+    "2026-11-29 4514：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2026-11-29 306：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2026-11-29 4537：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2026-11-29 431：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2026-11-29 4543：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2026-11-29 hualien-taipei outbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2026-11-29 hualien-taipei inbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2026-11-29 hualien-luodong outbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2026-11-29 hualien-luodong inbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2026-11-30 4514：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2026-11-30 306：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2026-11-30 4537：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2026-11-30 431：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2026-11-30 4543：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2026-11-30 hualien-taipei outbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2026-11-30 hualien-taipei inbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2026-11-30 hualien-luodong outbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2026-11-30 hualien-luodong inbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n"
+  ],
   "rail": {
     "text": "全線運行正常。",
-    "checkedAt": "2026-11-28T22:04:17.807Z"
+    "checkedAt": "2026-11-29T15:05:38.476Z"
   }
 }
