@@ -1,7 +1,7 @@
 {
   "days": {
     "2026-12-18": {
-      "checkedAt": "2026-12-17T17:57:57.303Z",
+      "checkedAt": "2026-12-17T18:24:47.817Z",
       "trains": [
         {
           "no": "4514",
@@ -105,7 +105,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-17T17:57:28.761Z",
+          "statusCheckedAt": "2026-12-17T18:24:17.193Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/18&trainNo=4514"
         },
         {
@@ -270,7 +270,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-17T17:57:31.476Z",
+          "statusCheckedAt": "2026-12-17T18:24:19.942Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/18&trainNo=306"
         },
         {
@@ -447,7 +447,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-17T17:57:34.189Z",
+          "statusCheckedAt": "2026-12-17T18:24:22.654Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/18&trainNo=4537"
         },
         {
@@ -630,7 +630,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-17T17:57:36.795Z",
+          "statusCheckedAt": "2026-12-17T18:24:25.419Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/18&trainNo=431"
         },
         {
@@ -735,7 +735,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-17T17:57:39.480Z",
+          "statusCheckedAt": "2026-12-17T18:24:28.126Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/18&trainNo=4543"
         }
       ],
@@ -1056,7 +1056,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-17T17:57:41.252Z",
+          "checkedAt": "2026-12-17T18:24:30.452Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1367,7 +1367,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-17T17:57:45.754Z",
+          "checkedAt": "2026-12-17T18:24:35.546Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1718,7 +1718,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-17T17:57:51.031Z",
+          "checkedAt": "2026-12-17T18:24:40.915Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -2069,7 +2069,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-17T17:57:55.298Z",
+          "checkedAt": "2026-12-17T18:24:45.812Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         }
       ]
@@ -5001,10 +5001,10 @@
       ]
     }
   },
-  "attemptedAt": "2026-12-17T17:57:22.977Z",
+  "attemptedAt": "2026-12-17T18:24:11.132Z",
   "errors": [],
   "rail": {
     "text": "全線運行正常。",
-    "checkedAt": "2026-12-17T17:58:31.423Z"
+    "checkedAt": "2026-12-17T18:24:48.490Z"
   }
 }
