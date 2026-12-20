@@ -1,7 +1,7 @@
 {
   "days": {
     "2026-12-21": {
-      "checkedAt": "2026-12-20T16:18:45.013Z",
+      "checkedAt": "2026-12-20T17:43:56.642Z",
       "trains": [
         {
           "no": "4514",
@@ -105,7 +105,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-20T16:18:17.013Z",
+          "statusCheckedAt": "2026-12-20T17:43:27.699Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/21&trainNo=4514"
         },
         {
@@ -270,7 +270,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-20T16:18:19.596Z",
+          "statusCheckedAt": "2026-12-20T17:43:30.362Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/21&trainNo=306"
         },
         {
@@ -447,7 +447,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-20T16:18:22.179Z",
+          "statusCheckedAt": "2026-12-20T17:43:33.175Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/21&trainNo=4537"
         },
         {
@@ -630,7 +630,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-20T16:18:24.757Z",
+          "statusCheckedAt": "2026-12-20T17:43:35.780Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/21&trainNo=431"
         },
         {
@@ -735,7 +735,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-20T16:18:27.317Z",
+          "statusCheckedAt": "2026-12-20T17:43:38.474Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/21&trainNo=4543"
         }
       ],
@@ -1016,7 +1016,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-20T16:18:30.013Z",
+          "checkedAt": "2026-12-20T17:43:40.215Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1303,7 +1303,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-20T16:18:33.631Z",
+          "checkedAt": "2026-12-20T17:43:45.199Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1622,7 +1622,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-20T16:18:38.426Z",
+          "checkedAt": "2026-12-20T17:43:49.709Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1957,7 +1957,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-20T16:18:43.008Z",
+          "checkedAt": "2026-12-20T17:43:54.637Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         }
       ]
@@ -3256,16 +3256,8 @@
   "weather": {
     "吉安鄉": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001505",
-      "checkedAt": "2026-12-20T16:19:25.839Z",
+      "checkedAt": "2026-12-20T17:44:02.701Z",
       "hours": [
-        {
-          "date": "2026-12-21",
-          "time": "00:00",
-          "temperature": "15",
-          "rain": "30%",
-          "description": "短暫雨",
-          "wind": "2 級"
-        },
         {
           "date": "2026-12-21",
           "time": "01:00",
@@ -3453,6 +3445,14 @@
         {
           "date": "2026-12-22",
           "time": "00:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "多雲",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "01:00",
           "temperature": "16",
           "rain": "10%",
           "description": "多雲",
@@ -3577,21 +3577,21 @@
           "rain": "20%",
           "description": "晴",
           "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "00:00",
+          "temperature": "20",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "≤1 級"
         }
       ]
     },
     "瑞穗鄉": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001509",
-      "checkedAt": "2026-12-20T16:19:29.612Z",
+      "checkedAt": "2026-12-20T17:44:06.035Z",
       "hours": [
-        {
-          "date": "2026-12-21",
-          "time": "00:00",
-          "temperature": "14",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
         {
           "date": "2026-12-21",
           "time": "01:00",
@@ -3779,6 +3779,14 @@
         {
           "date": "2026-12-22",
           "time": "00:00",
+          "temperature": "14",
+          "rain": "10%",
+          "description": "晴",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "01:00",
           "temperature": "14",
           "rain": "10%",
           "description": "晴",
@@ -3903,21 +3911,21 @@
           "rain": "20%",
           "description": "晴",
           "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "00:00",
+          "temperature": "19",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "≤1 級"
         }
       ]
     },
     "花蓮市": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001501",
-      "checkedAt": "2026-12-20T16:19:32.651Z",
+      "checkedAt": "2026-12-20T17:44:09.970Z",
       "hours": [
-        {
-          "date": "2026-12-21",
-          "time": "00:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≥6 級"
-        },
         {
           "date": "2026-12-21",
           "time": "01:00",
@@ -4105,6 +4113,14 @@
         {
           "date": "2026-12-22",
           "time": "00:00",
+          "temperature": "17",
+          "rain": "10%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "01:00",
           "temperature": "17",
           "rain": "10%",
           "description": "多雲",
@@ -4229,14 +4245,22 @@
           "rain": "20%",
           "description": "晴",
           "wind": "2 級"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "00:00",
+          "temperature": "20",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
         }
       ]
     }
   },
-  "attemptedAt": "2026-12-20T16:18:12.126Z",
+  "attemptedAt": "2026-12-20T17:43:22.919Z",
   "errors": [],
   "rail": {
     "text": "全線運行正常。",
-    "checkedAt": "2026-12-20T16:19:19.556Z"
+    "checkedAt": "2026-12-20T17:43:57.318Z"
   }
 }
