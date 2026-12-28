@@ -1,7 +1,7 @@
 {
   "days": {
     "2026-12-28": {
-      "checkedAt": "2026-12-28T00:33:21.822Z",
+      "checkedAt": "2026-12-28T15:27:52.931Z",
       "trains": [
         {
           "no": "4514",
@@ -105,7 +105,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T00:32:01.645Z",
+          "statusCheckedAt": "2026-12-28T15:27:14.395Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/28&trainNo=4514"
         },
         {
@@ -117,12 +117,7 @@
           "departure": "06:29",
           "arrival": "07:15",
           "status": null,
-          "lastReported": {
-            "name": "知本",
-            "arrival": "08:46",
-            "departure": "08:47",
-            "status": "準點"
-          },
+          "lastReported": null,
           "milestones": [
             {
               "name": "花蓮",
@@ -200,13 +195,13 @@
               "name": "臺東",
               "arrival": "08:33",
               "departure": "08:37",
-              "status": "準點"
+              "status": null
             },
             {
               "name": "知本",
               "arrival": "08:46",
               "departure": "08:47",
-              "status": "準點"
+              "status": null
             },
             {
               "name": "太麻里",
@@ -275,7 +270,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T00:32:04.448Z",
+          "statusCheckedAt": "2026-12-28T15:27:17.303Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/28&trainNo=306"
         },
         {
@@ -452,7 +447,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T00:32:07.100Z",
+          "statusCheckedAt": "2026-12-28T15:27:20.166Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/28&trainNo=4537"
         },
         {
@@ -635,7 +630,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T00:32:09.768Z",
+          "statusCheckedAt": "2026-12-28T15:27:23.034Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/28&trainNo=431"
         },
         {
@@ -740,7 +735,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T00:32:12.447Z",
+          "statusCheckedAt": "2026-12-28T15:27:25.755Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/28&trainNo=4543"
         }
       ],
@@ -766,41 +761,7 @@
               "type": "區間快",
               "departure": "06:05",
               "arrival": "09:15",
-              "summary": "區間快 4013 ( 花蓮 → 樹林 )",
-              "status": null,
-              "lastReported": {
-                "name": "瑞芳",
-                "arrival": "08:35",
-                "departure": "08:36",
-                "status": "準點"
-              },
-              "milestones": [
-                {
-                  "name": "花蓮",
-                  "arrival": "06:05",
-                  "departure": "06:05",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "07:22",
-                  "departure": "07:23",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "07:30",
-                  "departure": "07:32",
-                  "status": null
-                },
-                {
-                  "name": "臺北",
-                  "arrival": "09:15",
-                  "departure": "09:17",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:18.705Z"
+              "summary": "區間快 4013 ( 花蓮 → 樹林 )"
             },
             {
               "title": "普悠瑪 401",
@@ -808,41 +769,7 @@
               "type": "普悠瑪",
               "departure": "06:36",
               "arrival": "08:48",
-              "summary": "普悠瑪 401 ( 臺東 → 樹林 )",
-              "status": "誤點 1 分",
-              "lastReported": {
-                "name": "臺北",
-                "arrival": "08:48",
-                "departure": "08:50",
-                "status": "誤點 1 分"
-              },
-              "milestones": [
-                {
-                  "name": "臺東",
-                  "arrival": "04:58",
-                  "departure": "04:58",
-                  "status": null
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "06:33",
-                  "departure": "06:36",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "07:37",
-                  "departure": "07:38",
-                  "status": "誤點 2 分"
-                },
-                {
-                  "name": "臺北",
-                  "arrival": "08:48",
-                  "departure": "08:50",
-                  "status": "誤點 1 分"
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:21.343Z"
+              "summary": "普悠瑪 401 ( 臺東 → 樹林 )"
             },
             {
               "title": "自強(3000) 207",
@@ -850,41 +777,7 @@
               "type": "自強(3000)",
               "departure": "07:30",
               "arrival": "10:08",
-              "summary": "自強(3000) 207 ( 壽豐 → 樹林 ) 學生7折",
-              "status": null,
-              "lastReported": {
-                "name": "宜蘭",
-                "arrival": "08:40",
-                "departure": "08:42",
-                "status": "準點"
-              },
-              "milestones": [
-                {
-                  "name": "花蓮",
-                  "arrival": "07:27",
-                  "departure": "07:30",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "08:32",
-                  "departure": "08:34",
-                  "status": "準點"
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "08:40",
-                  "departure": "08:42",
-                  "status": "準點"
-                },
-                {
-                  "name": "臺北",
-                  "arrival": "10:08",
-                  "departure": "10:11",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:23.990Z"
+              "summary": "自強(3000) 207 ( 壽豐 → 樹林 ) 學生7折"
             },
             {
               "title": "自強 209",
@@ -892,41 +785,7 @@
               "type": "自強",
               "departure": "08:04",
               "arrival": "10:52",
-              "summary": "自強 209 ( 花蓮 → 樹林 ) 學生7折",
-              "status": null,
-              "lastReported": {
-                "name": "蘇澳新",
-                "arrival": "09:02",
-                "departure": "09:03",
-                "status": "誤點 1 分"
-              },
-              "milestones": [
-                {
-                  "name": "花蓮",
-                  "arrival": "08:04",
-                  "departure": "08:04",
-                  "status": "誤點 1 分"
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "09:12",
-                  "departure": "09:13",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "09:21",
-                  "departure": "09:23",
-                  "status": null
-                },
-                {
-                  "name": "臺北",
-                  "arrival": "10:52",
-                  "departure": "10:55",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:26.620Z"
+              "summary": "自強 209 ( 花蓮 → 樹林 ) 學生7折"
             },
             {
               "title": "自強(3000) 407",
@@ -1039,125 +898,13 @@
               "departure": "15:13",
               "arrival": "19:13",
               "summary": "莒光 653 ( 臺東 → 彰化 ) 學生5折"
-            },
-            {
-              "title": "自強(3000) 423",
-              "no": "423",
-              "type": "自強(3000)",
-              "departure": "15:25",
-              "arrival": "17:53",
-              "summary": "自強(3000) 423 ( 新左營 → 樹林 )"
-            },
-            {
-              "title": "自強(3000) 477",
-              "no": "477",
-              "type": "自強(3000)",
-              "departure": "16:05",
-              "arrival": "18:38",
-              "summary": "自強(3000) 477 ( 臺東 → 員林 )"
-            },
-            {
-              "title": "自強 281",
-              "no": "281",
-              "type": "自強",
-              "departure": "16:23",
-              "arrival": "19:25",
-              "summary": "自強 281 ( 花蓮 → 屏東 ) 學生5折"
-            },
-            {
-              "title": "太魯閣 231",
-              "no": "231",
-              "type": "太魯閣",
-              "departure": "16:45",
-              "arrival": "19:07",
-              "summary": "太魯閣 231 ( 花蓮 → 樹林 ) 學生8折"
-            },
-            {
-              "title": "自強(3000) 431",
-              "no": "431",
-              "type": "自強(3000)",
-              "departure": "17:23",
-              "arrival": "19:49",
-              "summary": "自強(3000) 431 ( 新左營 → 樹林 )"
-            },
-            {
-              "title": "自強(3000) 283",
-              "no": "283",
-              "type": "自強(3000)",
-              "departure": "17:43",
-              "arrival": "20:15",
-              "summary": "自強(3000) 283 ( 壽豐 → 斗六 ) 學生5折"
-            },
-            {
-              "title": "自強(3000) 285",
-              "no": "285",
-              "type": "自強(3000)",
-              "departure": "18:15",
-              "arrival": "20:43",
-              "summary": "自強(3000) 285 ( 花蓮 → 彰化 ) 學生5折"
-            },
-            {
-              "title": "普悠瑪 235",
-              "no": "235",
-              "type": "普悠瑪",
-              "departure": "18:32",
-              "arrival": "21:19",
-              "summary": "普悠瑪 235 ( 花蓮 → 樹林 ) 學生5折"
-            },
-            {
-              "title": "自強(3000) 439",
-              "no": "439",
-              "type": "自強(3000)",
-              "departure": "19:06",
-              "arrival": "21:34",
-              "summary": "自強(3000) 439 ( 臺東 → 樹林 ) 學生7折"
-            },
-            {
-              "title": "自強(3000) 441",
-              "no": "441",
-              "type": "自強(3000)",
-              "departure": "19:19",
-              "arrival": "21:38",
-              "summary": "自強(3000) 441 ( 新左營 → 樹林 ) 學生8折"
-            },
-            {
-              "title": "區間快 4037",
-              "no": "4037",
-              "type": "區間快",
-              "departure": "19:24",
-              "arrival": "22:52",
-              "summary": "區間快 4037 ( 花蓮 → 桃園 )"
-            },
-            {
-              "title": "自強(3000) 445",
-              "no": "445",
-              "type": "自強(3000)",
-              "departure": "20:36",
-              "arrival": "23:07",
-              "summary": "自強(3000) 445 ( 新左營 → 樹林 ) 學生5折"
-            },
-            {
-              "title": "區間快 4041",
-              "no": "4041",
-              "type": "區間快",
-              "departure": "21:20",
-              "arrival": "00:08",
-              "summary": "區間快 4041 ( 臺東 → 樹林 )"
-            },
-            {
-              "title": "普悠瑪 447",
-              "no": "447",
-              "type": "普悠瑪",
-              "departure": "21:53",
-              "arrival": "00:15",
-              "summary": "普悠瑪 447 ( 臺東 → 樹林 ) 學生5折"
             }
           ],
           "window": [
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T00:32:26.620Z",
+          "checkedAt": "2026-12-28T15:27:27.882Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1181,47 +928,7 @@
               "type": "自強(3000)",
               "departure": "06:30",
               "arrival": "08:57",
-              "summary": "自強(3000) 406 ( 樹林 → 臺東 ) 學生7折",
-              "status": "誤點 3 分",
-              "lastReported": {
-                "name": "花蓮",
-                "arrival": "08:57",
-                "departure": "09:01",
-                "status": "誤點 3 分"
-              },
-              "milestones": [
-                {
-                  "name": "臺北",
-                  "arrival": "06:27",
-                  "departure": "06:30",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "07:50",
-                  "departure": "07:51",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "07:58",
-                  "departure": "08:00",
-                  "status": "誤點 1 分"
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "08:57",
-                  "departure": "09:01",
-                  "status": "誤點 3 分"
-                },
-                {
-                  "name": "臺東",
-                  "arrival": "11:02",
-                  "departure": "11:02",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:33.297Z"
+              "summary": "自強(3000) 406 ( 樹林 → 臺東 ) 學生7折"
             },
             {
               "title": "自強(3000) 408",
@@ -1229,35 +936,7 @@
               "type": "自強(3000)",
               "departure": "07:20",
               "arrival": "09:35",
-              "summary": "自強(3000) 408 ( 樹林 → 臺東 ) 學生8折",
-              "status": "準點",
-              "lastReported": {
-                "name": "花蓮",
-                "arrival": "09:35",
-                "departure": "09:38",
-                "status": "準點"
-              },
-              "milestones": [
-                {
-                  "name": "臺北",
-                  "arrival": "07:13",
-                  "departure": "07:20",
-                  "status": null
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "09:35",
-                  "departure": "09:38",
-                  "status": "準點"
-                },
-                {
-                  "name": "臺東",
-                  "arrival": "11:10",
-                  "departure": "11:10",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:36.324Z"
+              "summary": "自強(3000) 408 ( 樹林 → 臺東 ) 學生8折"
             },
             {
               "title": "自強 272",
@@ -1265,41 +944,7 @@
               "type": "自強",
               "departure": "07:24",
               "arrival": "10:40",
-              "summary": "自強 272 ( 苗栗 → 花蓮 ) 學生5折",
-              "status": null,
-              "lastReported": {
-                "name": "福隆",
-                "arrival": "08:37",
-                "departure": "08:38",
-                "status": "準點"
-              },
-              "milestones": [
-                {
-                  "name": "臺北",
-                  "arrival": "07:20",
-                  "departure": "07:24",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "09:19",
-                  "departure": "09:20",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "09:28",
-                  "departure": "09:30",
-                  "status": null
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "10:40",
-                  "departure": "10:40",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:39.348Z"
+              "summary": "自強 272 ( 苗栗 → 花蓮 ) 學生5折"
             },
             {
               "title": "自強(3000) 410",
@@ -1307,47 +952,7 @@
               "type": "自強(3000)",
               "departure": "07:55",
               "arrival": "10:18",
-              "summary": "自強(3000) 410 ( 樹林 → 新左營 ) 學生7折",
-              "status": null,
-              "lastReported": {
-                "name": "宜蘭",
-                "arrival": "09:11",
-                "departure": "09:13",
-                "status": "誤點 3 分"
-              },
-              "milestones": [
-                {
-                  "name": "臺北",
-                  "arrival": "07:52",
-                  "departure": "07:55",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "09:11",
-                  "departure": "09:13",
-                  "status": "誤點 3 分"
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "09:19",
-                  "departure": "09:21",
-                  "status": null
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "10:18",
-                  "departure": "10:21",
-                  "status": null
-                },
-                {
-                  "name": "臺東",
-                  "arrival": "12:32",
-                  "departure": "12:35",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:42.412Z"
+              "summary": "自強(3000) 410 ( 樹林 → 新左營 ) 學生7折"
             },
             {
               "title": "自強(3000) 472",
@@ -1524,13 +1129,37 @@
               "departure": "17:40",
               "arrival": "19:59",
               "summary": "普悠瑪 282 ( 彰化 → 花蓮 )"
+            },
+            {
+              "title": "自強(3000) 438",
+              "no": "438",
+              "type": "自強(3000)",
+              "departure": "18:34",
+              "arrival": "20:49",
+              "summary": "自強(3000) 438 ( 樹林 → 臺東 ) 學生7折"
+            },
+            {
+              "title": "自強 246",
+              "no": "246",
+              "type": "自強",
+              "departure": "18:40",
+              "arrival": "22:00",
+              "summary": "自強 246 ( 樹林 → 花蓮 ) 學生5折"
+            },
+            {
+              "title": "區間快 4046",
+              "no": "4046",
+              "type": "區間快",
+              "departure": "19:00",
+              "arrival": "22:31",
+              "summary": "區間快 4046 ( 新豐 → 花蓮 )"
             }
           ],
           "window": [
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T00:32:42.412Z",
+          "checkedAt": "2026-12-28T15:27:32.255Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1578,35 +1207,7 @@
               "type": "區間",
               "departure": "07:34",
               "arrival": "09:20",
-              "summary": "區間 4133 ( 花蓮 → 宜蘭 )",
-              "status": null,
-              "lastReported": {
-                "name": "武塔",
-                "arrival": "08:39",
-                "departure": "08:40",
-                "status": "準點"
-              },
-              "milestones": [
-                {
-                  "name": "花蓮",
-                  "arrival": "07:34",
-                  "departure": "07:34",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "09:20",
-                  "departure": "09:22",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "09:33",
-                  "departure": "09:33",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:51.757Z"
+              "summary": "區間 4133 ( 花蓮 → 宜蘭 )"
             },
             {
               "title": "自強 209",
@@ -1614,41 +1215,7 @@
               "type": "自強",
               "departure": "08:04",
               "arrival": "09:12",
-              "summary": "自強 209 ( 花蓮 → 樹林 ) 學生7折",
-              "status": null,
-              "lastReported": {
-                "name": "蘇澳新",
-                "arrival": "09:02",
-                "departure": "09:03",
-                "status": "誤點 1 分"
-              },
-              "milestones": [
-                {
-                  "name": "花蓮",
-                  "arrival": "08:04",
-                  "departure": "08:04",
-                  "status": "誤點 1 分"
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "09:12",
-                  "departure": "09:13",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "09:21",
-                  "departure": "09:23",
-                  "status": null
-                },
-                {
-                  "name": "臺北",
-                  "arrival": "10:52",
-                  "departure": "10:55",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:54.816Z"
+              "summary": "自強 209 ( 花蓮 → 樹林 ) 學生7折"
             },
             {
               "title": "自強(3000) 407",
@@ -1656,47 +1223,7 @@
               "type": "自強(3000)",
               "departure": "08:57",
               "arrival": "09:58",
-              "summary": "自強(3000) 407 ( 臺東 → 樹林 ) 學生8折",
-              "status": null,
-              "lastReported": {
-                "name": "志學",
-                "arrival": "08:39",
-                "departure": "08:40",
-                "status": "誤點 1 分"
-              },
-              "milestones": [
-                {
-                  "name": "臺東",
-                  "arrival": "06:45",
-                  "departure": "06:45",
-                  "status": null
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "08:53",
-                  "departure": "08:57",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "09:58",
-                  "departure": "10:00",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "10:06",
-                  "departure": "10:08",
-                  "status": null
-                },
-                {
-                  "name": "臺北",
-                  "arrival": "11:28",
-                  "departure": "11:31",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:32:57.875Z"
+              "summary": "自強(3000) 407 ( 臺東 → 樹林 ) 學生8折"
             },
             {
               "title": "區間 4161",
@@ -1704,30 +1231,7 @@
               "type": "區間",
               "departure": "09:28",
               "arrival": "11:05",
-              "summary": "區間 4161 ( 花蓮 → 宜蘭 )",
-              "status": null,
-              "lastReported": null,
-              "milestones": [
-                {
-                  "name": "花蓮",
-                  "arrival": "09:28",
-                  "departure": "09:28",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "11:05",
-                  "departure": "11:06",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "11:17",
-                  "departure": "11:17",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:33:00.906Z"
+              "summary": "區間 4161 ( 花蓮 → 宜蘭 )"
             },
             {
               "title": "自強(3000) 411",
@@ -1974,7 +1478,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T00:33:00.906Z",
+          "checkedAt": "2026-12-28T15:27:38.709Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -2006,35 +1510,7 @@
               "type": "區間",
               "departure": "06:57",
               "arrival": "08:38",
-              "summary": "區間 4114 ( 宜蘭 → 花蓮 )",
-              "status": "誤點 1 分",
-              "lastReported": {
-                "name": "花蓮",
-                "arrival": "08:38",
-                "departure": "08:38",
-                "status": "誤點 1 分"
-              },
-              "milestones": [
-                {
-                  "name": "宜蘭",
-                  "arrival": "06:45",
-                  "departure": "06:45",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "06:56",
-                  "departure": "06:57",
-                  "status": null
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "08:38",
-                  "departure": "08:38",
-                  "status": "誤點 1 分"
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:33:10.581Z"
+              "summary": "區間 4114 ( 宜蘭 → 花蓮 )"
             },
             {
               "title": "普悠瑪 402",
@@ -2050,35 +1526,7 @@
               "type": "區間",
               "departure": "07:48",
               "arrival": "09:51",
-              "summary": "區間 4124 ( 頭城 → 花蓮 )",
-              "status": null,
-              "lastReported": {
-                "name": "漢本",
-                "arrival": "08:47",
-                "departure": "08:48",
-                "status": "準點"
-              },
-              "milestones": [
-                {
-                  "name": "宜蘭",
-                  "arrival": "07:34",
-                  "departure": "07:36",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "07:46",
-                  "departure": "07:48",
-                  "status": null
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "09:51",
-                  "departure": "09:51",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:33:13.673Z"
+              "summary": "區間 4124 ( 頭城 → 花蓮 )"
             },
             {
               "title": "自強(3000) 406",
@@ -2086,47 +1534,7 @@
               "type": "自強(3000)",
               "departure": "08:00",
               "arrival": "08:57",
-              "summary": "自強(3000) 406 ( 樹林 → 臺東 ) 學生7折",
-              "status": "誤點 3 分",
-              "lastReported": {
-                "name": "花蓮",
-                "arrival": "08:57",
-                "departure": "09:01",
-                "status": "誤點 3 分"
-              },
-              "milestones": [
-                {
-                  "name": "臺北",
-                  "arrival": "06:27",
-                  "departure": "06:30",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "07:50",
-                  "departure": "07:51",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "07:58",
-                  "departure": "08:00",
-                  "status": "誤點 1 分"
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "08:57",
-                  "departure": "09:01",
-                  "status": "誤點 3 分"
-                },
-                {
-                  "name": "臺東",
-                  "arrival": "11:02",
-                  "departure": "11:02",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:33:16.702Z"
+              "summary": "自強(3000) 406 ( 樹林 → 臺東 ) 學生7折"
             },
             {
               "title": "自強(3000) 410",
@@ -2134,47 +1542,7 @@
               "type": "自強(3000)",
               "departure": "09:21",
               "arrival": "10:18",
-              "summary": "自強(3000) 410 ( 樹林 → 新左營 ) 學生7折",
-              "status": null,
-              "lastReported": {
-                "name": "宜蘭",
-                "arrival": "09:11",
-                "departure": "09:13",
-                "status": "誤點 3 分"
-              },
-              "milestones": [
-                {
-                  "name": "臺北",
-                  "arrival": "07:52",
-                  "departure": "07:55",
-                  "status": null
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "09:11",
-                  "departure": "09:13",
-                  "status": "誤點 3 分"
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "09:19",
-                  "departure": "09:21",
-                  "status": null
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "10:18",
-                  "departure": "10:21",
-                  "status": null
-                },
-                {
-                  "name": "臺東",
-                  "arrival": "12:32",
-                  "departure": "12:35",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T00:33:19.810Z"
+              "summary": "自強(3000) 410 ( 樹林 → 新左營 ) 學生7折"
             },
             {
               "title": "自強 272",
@@ -2438,7 +1806,41 @@
               "type": "普悠瑪",
               "departure": "22:42",
               "arrival": "23:39",
-              "summary": "普悠瑪 288 ( 彰化 → 花蓮 ) 學生8折"
+              "summary": "普悠瑪 288 ( 彰化 → 花蓮 ) 學生8折",
+              "status": "準點",
+              "lastReported": {
+                "name": "花蓮",
+                "arrival": "23:39",
+                "departure": "23:39",
+                "status": "準點"
+              },
+              "milestones": [
+                {
+                  "name": "臺北",
+                  "arrival": "21:17",
+                  "departure": "21:20",
+                  "status": null
+                },
+                {
+                  "name": "宜蘭",
+                  "arrival": "22:32",
+                  "departure": "22:34",
+                  "status": null
+                },
+                {
+                  "name": "羅東",
+                  "arrival": "22:40",
+                  "departure": "22:42",
+                  "status": "誤點 1 分"
+                },
+                {
+                  "name": "花蓮",
+                  "arrival": "23:39",
+                  "departure": "23:39",
+                  "status": "準點"
+                }
+              ],
+              "statusCheckedAt": "2026-12-28T15:27:48.218Z"
             },
             {
               "title": "莒光 554",
@@ -2454,20 +1856,54 @@
               "type": "普悠瑪",
               "departure": "23:27",
               "arrival": "00:24",
-              "summary": "普悠瑪 256 ( 樹林 → 花蓮 ) 學生5折"
+              "summary": "普悠瑪 256 ( 樹林 → 花蓮 ) 學生5折",
+              "status": null,
+              "lastReported": {
+                "name": "羅東",
+                "arrival": "23:25",
+                "departure": "23:27",
+                "status": "誤點 10 分"
+              },
+              "milestones": [
+                {
+                  "name": "臺北",
+                  "arrival": "21:58",
+                  "departure": "22:01",
+                  "status": null
+                },
+                {
+                  "name": "宜蘭",
+                  "arrival": "23:17",
+                  "departure": "23:19",
+                  "status": "誤點 10 分"
+                },
+                {
+                  "name": "羅東",
+                  "arrival": "23:25",
+                  "departure": "23:27",
+                  "status": "誤點 10 分"
+                },
+                {
+                  "name": "花蓮",
+                  "arrival": "00:24",
+                  "departure": "00:24",
+                  "status": null
+                }
+              ],
+              "statusCheckedAt": "2026-12-28T15:27:50.923Z"
             }
           ],
           "window": [
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T00:33:19.811Z",
+          "checkedAt": "2026-12-28T15:27:50.923Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         }
       ]
     },
     "2026-12-29": {
-      "checkedAt": "2026-12-28T00:34:00.738Z",
+      "checkedAt": "2026-12-28T15:28:33.441Z",
       "trains": [
         {
           "no": "4514",
@@ -2571,7 +2007,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T00:33:24.879Z",
+          "statusCheckedAt": "2026-12-28T15:27:55.675Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/29&trainNo=4514"
         },
         {
@@ -2736,7 +2172,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T00:33:27.944Z",
+          "statusCheckedAt": "2026-12-28T15:27:58.429Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/29&trainNo=306"
         },
         {
@@ -2913,7 +2349,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T00:33:31.010Z",
+          "statusCheckedAt": "2026-12-28T15:28:01.170Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/29&trainNo=4537"
         },
         {
@@ -3096,7 +2532,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T00:33:34.081Z",
+          "statusCheckedAt": "2026-12-28T15:28:03.866Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/29&trainNo=431"
         },
         {
@@ -3201,7 +2637,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T00:33:37.135Z",
+          "statusCheckedAt": "2026-12-28T15:28:07.023Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/29&trainNo=4543"
         }
       ],
@@ -3420,13 +2856,69 @@
               "departure": "18:15",
               "arrival": "20:43",
               "summary": "自強(3000) 285 ( 花蓮 → 彰化 ) 學生5折"
+            },
+            {
+              "title": "普悠瑪 235",
+              "no": "235",
+              "type": "普悠瑪",
+              "departure": "18:32",
+              "arrival": "21:19",
+              "summary": "普悠瑪 235 ( 花蓮 → 樹林 ) 學生5折"
+            },
+            {
+              "title": "自強(3000) 439",
+              "no": "439",
+              "type": "自強(3000)",
+              "departure": "19:06",
+              "arrival": "21:34",
+              "summary": "自強(3000) 439 ( 臺東 → 樹林 ) 學生7折"
+            },
+            {
+              "title": "自強(3000) 441",
+              "no": "441",
+              "type": "自強(3000)",
+              "departure": "19:19",
+              "arrival": "21:38",
+              "summary": "自強(3000) 441 ( 新左營 → 樹林 ) 學生7折"
+            },
+            {
+              "title": "區間快 4037",
+              "no": "4037",
+              "type": "區間快",
+              "departure": "19:24",
+              "arrival": "22:52",
+              "summary": "區間快 4037 ( 花蓮 → 桃園 )"
+            },
+            {
+              "title": "自強(3000) 445",
+              "no": "445",
+              "type": "自強(3000)",
+              "departure": "20:36",
+              "arrival": "23:07",
+              "summary": "自強(3000) 445 ( 新左營 → 樹林 ) 學生5折"
+            },
+            {
+              "title": "區間快 4041",
+              "no": "4041",
+              "type": "區間快",
+              "departure": "21:20",
+              "arrival": "00:08",
+              "summary": "區間快 4041 ( 臺東 → 樹林 )"
+            },
+            {
+              "title": "普悠瑪 447",
+              "no": "447",
+              "type": "普悠瑪",
+              "departure": "21:53",
+              "arrival": "00:15",
+              "summary": "普悠瑪 447 ( 臺東 → 樹林 ) 學生5折"
             }
           ],
           "window": [
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T00:33:39.500Z",
+          "checkedAt": "2026-12-28T15:28:11.714Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -3705,7 +3197,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T00:33:45.885Z",
+          "checkedAt": "2026-12-28T15:28:18.513Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -4024,7 +3516,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T00:33:52.215Z",
+          "checkedAt": "2026-12-28T15:28:24.905Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -4351,7 +3843,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T00:33:58.733Z",
+          "checkedAt": "2026-12-28T15:28:31.436Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         }
       ]
@@ -4360,141 +3852,21 @@
   "weather": {
     "吉安鄉": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001505",
-      "checkedAt": "2026-12-28T00:34:10.396Z",
+      "checkedAt": "2026-12-28T15:28:41.345Z",
       "hours": [
-        {
-          "date": "2026-12-28",
-          "time": "08:00",
-          "temperature": "15",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "09:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "10:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "11:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "12:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "13:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "14:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "15:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "16:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "17:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "18:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "19:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "20:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "21:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "22:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
         {
           "date": "2026-12-28",
           "time": "23:00",
           "temperature": "17",
-          "rain": "10%",
+          "rain": "20%",
           "description": "陰",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2026-12-29",
           "time": "00:00",
           "temperature": "17",
-          "rain": "10%",
+          "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -4502,61 +3874,13 @@
           "date": "2026-12-29",
           "time": "01:00",
           "temperature": "17",
-          "rain": "10%",
+          "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2026-12-29",
           "time": "02:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "03:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "04:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "05:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "06:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "07:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "08:00",
           "temperature": "17",
           "rain": "20%",
           "description": "陰",
@@ -4564,8 +3888,72 @@
         },
         {
           "date": "2026-12-29",
+          "time": "03:00",
+          "temperature": "17",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "04:00",
+          "temperature": "17",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "05:00",
+          "temperature": "16",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "06:00",
+          "temperature": "16",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "07:00",
+          "temperature": "16",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "08:00",
+          "temperature": "18",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
           "time": "09:00",
-          "temperature": "19",
+          "temperature": "20",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "10:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "11:00",
+          "temperature": "22",
           "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
@@ -4580,35 +3968,99 @@
         },
         {
           "date": "2026-12-29",
+          "time": "13:00",
+          "temperature": "22",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "14:00",
+          "temperature": "22",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
           "time": "15:00",
           "temperature": "21",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "17:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "18:00",
+          "temperature": "20",
           "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2026-12-29",
-          "time": "18:00",
+          "time": "19:00",
           "temperature": "20",
-          "rain": "30%",
-          "description": "短暫雨",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "20:00",
+          "temperature": "20",
+          "rain": "20%",
+          "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2026-12-29",
           "time": "21:00",
-          "temperature": "19",
-          "rain": "30%",
-          "description": "短暫雨",
+          "temperature": "20",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "22:00",
+          "temperature": "20",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "23:00",
+          "temperature": "20",
+          "rain": "20%",
+          "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2026-12-30",
           "time": "00:00",
-          "temperature": "19",
+          "temperature": "20",
           "rain": "30%",
           "description": "短暫雨",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-30",
@@ -4621,22 +4073,30 @@
         {
           "date": "2026-12-30",
           "time": "06:00",
-          "temperature": "18",
+          "temperature": "19",
           "rain": "20%",
           "description": "陰",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-30",
           "time": "09:00",
-          "temperature": "21",
+          "temperature": "22",
           "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
+          "description": "多雲",
+          "wind": "2 級"
         },
         {
           "date": "2026-12-30",
           "time": "12:00",
+          "temperature": "25",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "15:00",
           "temperature": "24",
           "rain": "20%",
           "description": "多雲",
@@ -4644,178 +4104,82 @@
         },
         {
           "date": "2026-12-30",
-          "time": "15:00",
-          "temperature": "23",
+          "time": "18:00",
+          "temperature": "22",
           "rain": "20%",
           "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "18:00",
-          "temperature": "21",
-          "rain": "20%",
-          "description": "晴",
           "wind": "≤1 級"
         },
         {
           "date": "2026-12-30",
           "time": "21:00",
-          "temperature": "20",
-          "rain": "10%",
+          "temperature": "21",
+          "rain": "20%",
           "description": "多雲",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-31",
           "time": "00:00",
           "temperature": "20",
-          "rain": "10%",
+          "rain": "20%",
           "description": "多雲",
           "wind": "2 級"
         },
         {
           "date": "2026-12-31",
           "time": "03:00",
-          "temperature": "19",
-          "rain": "10%",
+          "temperature": "20",
+          "rain": "20%",
           "description": "多雲",
           "wind": "2 級"
         },
         {
           "date": "2026-12-31",
           "time": "06:00",
-          "temperature": "18",
+          "temperature": "19",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "09:00",
+          "temperature": "22",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "12:00",
+          "temperature": "24",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "15:00",
+          "temperature": "23",
           "rain": "10%",
           "description": "多雲",
           "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "18:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "≤1 級"
         }
       ]
     },
     "瑞穗鄉": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001509",
-      "checkedAt": "2026-12-28T00:34:14.347Z",
+      "checkedAt": "2026-12-28T15:28:44.712Z",
       "hours": [
-        {
-          "date": "2026-12-28",
-          "time": "08:00",
-          "temperature": "13",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "09:00",
-          "temperature": "14",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "10:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "11:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "12:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "13:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "14:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "15:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "16:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "17:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "18:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "19:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "20:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "21:00",
-          "temperature": "15",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "22:00",
-          "temperature": "15",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
         {
           "date": "2026-12-28",
           "time": "23:00",
@@ -4867,7 +4231,7 @@
         {
           "date": "2026-12-29",
           "time": "05:00",
-          "temperature": "14",
+          "temperature": "15",
           "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
@@ -4875,7 +4239,7 @@
         {
           "date": "2026-12-29",
           "time": "06:00",
-          "temperature": "14",
+          "temperature": "15",
           "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
@@ -4883,7 +4247,7 @@
         {
           "date": "2026-12-29",
           "time": "07:00",
-          "temperature": "14",
+          "temperature": "15",
           "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
@@ -4891,7 +4255,7 @@
         {
           "date": "2026-12-29",
           "time": "08:00",
-          "temperature": "15",
+          "temperature": "16",
           "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
@@ -4900,6 +4264,22 @@
           "date": "2026-12-29",
           "time": "09:00",
           "temperature": "17",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "10:00",
+          "temperature": "19",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "11:00",
+          "temperature": "21",
           "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
@@ -4910,36 +4290,100 @@
           "temperature": "21",
           "rain": "20%",
           "description": "陰",
-          "wind": "≤1 級"
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "13:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "14:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
         },
         {
           "date": "2026-12-29",
           "time": "15:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:00",
           "temperature": "20",
           "rain": "20%",
           "description": "陰",
-          "wind": "≤1 級"
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "17:00",
+          "temperature": "20",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
         },
         {
           "date": "2026-12-29",
           "time": "18:00",
           "temperature": "19",
-          "rain": "20%",
-          "description": "陰",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:00",
+          "temperature": "19",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "20:00",
+          "temperature": "19",
+          "rain": "30%",
+          "description": "短暫雨",
           "wind": "≤1 級"
         },
         {
           "date": "2026-12-29",
           "time": "21:00",
-          "temperature": "18",
-          "rain": "20%",
-          "description": "陰",
+          "temperature": "19",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "22:00",
+          "temperature": "19",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "23:00",
+          "temperature": "19",
+          "rain": "30%",
+          "description": "短暫雨",
           "wind": "≤1 級"
         },
         {
           "date": "2026-12-30",
           "time": "00:00",
-          "temperature": "18",
+          "temperature": "19",
           "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
@@ -4947,39 +4391,39 @@
         {
           "date": "2026-12-30",
           "time": "03:00",
-          "temperature": "17",
-          "rain": "20%",
+          "temperature": "18",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2026-12-30",
           "time": "06:00",
-          "temperature": "17",
-          "rain": "20%",
+          "temperature": "18",
+          "rain": "10%",
           "description": "陰",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-30",
           "time": "09:00",
-          "temperature": "19",
-          "rain": "20%",
+          "temperature": "21",
+          "rain": "10%",
           "description": "多雲",
           "wind": "≤1 級"
         },
         {
           "date": "2026-12-30",
           "time": "12:00",
-          "temperature": "23",
+          "temperature": "25",
           "rain": "20%",
-          "description": "陰",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
           "date": "2026-12-30",
           "time": "15:00",
-          "temperature": "22",
+          "temperature": "24",
           "rain": "20%",
           "description": "多雲",
           "wind": "2 級"
@@ -4987,7 +4431,7 @@
         {
           "date": "2026-12-30",
           "time": "18:00",
-          "temperature": "20",
+          "temperature": "21",
           "rain": "20%",
           "description": "多雲",
           "wind": "≤1 級"
@@ -4995,182 +4439,94 @@
         {
           "date": "2026-12-30",
           "time": "21:00",
-          "temperature": "18",
-          "rain": "10%",
+          "temperature": "20",
+          "rain": "20%",
           "description": "多雲",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-31",
           "time": "00:00",
-          "temperature": "18",
-          "rain": "10%",
+          "temperature": "19",
+          "rain": "20%",
           "description": "多雲",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-31",
           "time": "03:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "≤1 級"
+          "temperature": "19",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
         },
         {
           "date": "2026-12-31",
           "time": "06:00",
-          "temperature": "17",
-          "rain": "10%",
+          "temperature": "18",
+          "rain": "20%",
           "description": "多雲",
-          "wind": "≤1 級"
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "09:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "12:00",
+          "temperature": "24",
+          "rain": "20%",
+          "description": "晴",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "15:00",
+          "temperature": "23",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "18:00",
+          "temperature": "20",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
         }
       ]
     },
     "花蓮市": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001501",
-      "checkedAt": "2026-12-28T00:34:17.915Z",
+      "checkedAt": "2026-12-28T15:28:48.564Z",
       "hours": [
         {
           "date": "2026-12-28",
-          "time": "08:00",
-          "temperature": "15",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "09:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "10:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "11:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "12:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "13:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "14:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "15:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "16:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "17:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "18:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "19:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "20:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "21:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "22:00",
-          "temperature": "18",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-28",
           "time": "23:00",
-          "temperature": "17",
-          "rain": "10%",
+          "temperature": "18",
+          "rain": "20%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2026-12-29",
           "time": "00:00",
-          "temperature": "17",
-          "rain": "10%",
+          "temperature": "18",
+          "rain": "20%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2026-12-29",
           "time": "01:00",
-          "temperature": "17",
-          "rain": "10%",
+          "temperature": "18",
+          "rain": "20%",
           "description": "陰",
           "wind": "2 級"
         },
@@ -5178,7 +4534,7 @@
           "date": "2026-12-29",
           "time": "02:00",
           "temperature": "17",
-          "rain": "10%",
+          "rain": "20%",
           "description": "陰",
           "wind": "2 級"
         },
@@ -5188,7 +4544,7 @@
           "temperature": "17",
           "rain": "20%",
           "description": "陰",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-29",
@@ -5196,7 +4552,7 @@
           "temperature": "17",
           "rain": "20%",
           "description": "陰",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-29",
@@ -5204,36 +4560,52 @@
           "temperature": "17",
           "rain": "20%",
           "description": "陰",
-          "wind": "≤1 級"
+          "wind": "2 級"
         },
         {
           "date": "2026-12-29",
           "time": "06:00",
           "temperature": "17",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
         },
         {
           "date": "2026-12-29",
           "time": "07:00",
           "temperature": "17",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
         },
         {
           "date": "2026-12-29",
           "time": "08:00",
           "temperature": "18",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "09:00",
+          "temperature": "20",
           "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2026-12-29",
-          "time": "09:00",
-          "temperature": "19",
+          "time": "10:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "11:00",
+          "temperature": "22",
           "rain": "20%",
           "description": "陰",
           "wind": "≤1 級"
@@ -5248,7 +4620,39 @@
         },
         {
           "date": "2026-12-29",
+          "time": "13:00",
+          "temperature": "22",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "14:00",
+          "temperature": "22",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
           "time": "15:00",
+          "temperature": "22",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:00",
+          "temperature": "22",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "17:00",
           "temperature": "21",
           "rain": "20%",
           "description": "陰",
@@ -5257,7 +4661,23 @@
         {
           "date": "2026-12-29",
           "time": "18:00",
-          "temperature": "20",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "20:00",
+          "temperature": "21",
           "rain": "20%",
           "description": "陰",
           "wind": "2 級"
@@ -5266,13 +4686,37 @@
           "date": "2026-12-29",
           "time": "21:00",
           "temperature": "20",
-          "rain": "20%",
-          "description": "陰",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "22:00",
+          "temperature": "20",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "23:00",
+          "temperature": "20",
+          "rain": "30%",
+          "description": "短暫雨",
           "wind": "2 級"
         },
         {
           "date": "2026-12-30",
           "time": "00:00",
+          "temperature": "20",
+          "rain": "40%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "03:00",
           "temperature": "20",
           "rain": "20%",
           "description": "陰",
@@ -5280,16 +4724,8 @@
         },
         {
           "date": "2026-12-30",
-          "time": "03:00",
-          "temperature": "19",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-30",
           "time": "06:00",
-          "temperature": "19",
+          "temperature": "20",
           "rain": "20%",
           "description": "陰",
           "wind": "2 級"
@@ -5297,74 +4733,106 @@
         {
           "date": "2026-12-30",
           "time": "09:00",
-          "temperature": "21",
+          "temperature": "22",
           "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
+          "description": "多雲",
+          "wind": "2 級"
         },
         {
           "date": "2026-12-30",
+          "time": "12:00",
+          "temperature": "25",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "15:00",
+          "temperature": "24",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "18:00",
+          "temperature": "22",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "21:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "00:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "03:00",
+          "temperature": "21",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "06:00",
+          "temperature": "20",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "09:00",
+          "temperature": "22",
+          "rain": "40%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
           "time": "12:00",
           "temperature": "24",
           "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "15:00",
-          "temperature": "23",
-          "rain": "20%",
           "description": "多雲",
           "wind": "2 級"
         },
         {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
+          "time": "15:00",
+          "temperature": "23",
+          "rain": "10%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2026-12-31",
           "time": "18:00",
           "temperature": "22",
           "rain": "20%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "21:00",
-          "temperature": "21",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-31",
-          "time": "00:00",
-          "temperature": "20",
-          "rain": "20%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-31",
-          "time": "03:00",
-          "temperature": "20",
-          "rain": "10%",
-          "description": "多雲",
-          "wind": "2 級"
-        },
-        {
-          "date": "2026-12-31",
-          "time": "06:00",
-          "temperature": "19",
-          "rain": "10%",
-          "description": "多雲",
+          "description": "晴",
           "wind": "2 級"
         }
       ]
     }
   },
-  "attemptedAt": "2026-12-28T00:31:55.159Z",
+  "attemptedAt": "2026-12-28T15:27:08.235Z",
   "errors": [],
   "rail": {
     "text": "全線運行正常。",
-    "checkedAt": "2026-12-28T00:34:01.999Z"
+    "checkedAt": "2026-12-28T15:28:34.758Z"
   }
 }
