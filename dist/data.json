@@ -1,7 +1,7 @@
 {
   "days": {
     "2026-12-29": {
-      "checkedAt": "2026-12-28T23:21:33.200Z",
+      "checkedAt": "2026-12-29T00:17:24.161Z",
       "trains": [
         {
           "no": "4514",
@@ -105,7 +105,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T23:20:23.051Z",
+          "statusCheckedAt": "2026-12-29T00:16:08.944Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/29&trainNo=4514"
         },
         {
@@ -116,11 +116,11 @@
           "direction": "outbound",
           "departure": "06:29",
           "arrival": "07:15",
-          "status": "誤點 1 分",
+          "status": null,
           "lastReported": {
-            "name": "玉里",
-            "arrival": "07:32",
-            "departure": "07:34",
+            "name": "鹿野",
+            "arrival": "08:20",
+            "departure": "08:21",
             "status": "誤點 1 分"
           },
           "milestones": [
@@ -164,13 +164,13 @@
               "name": "瑞穗",
               "arrival": "07:15",
               "departure": "07:19",
-              "status": "誤點 1 分"
+              "status": null
             },
             {
               "name": "玉里",
               "arrival": "07:32",
               "departure": "07:34",
-              "status": "誤點 1 分"
+              "status": null
             },
             {
               "name": "富里",
@@ -188,13 +188,13 @@
               "name": "關山",
               "arrival": "08:07",
               "departure": "08:09",
-              "status": null
+              "status": "誤點 1 分"
             },
             {
               "name": "鹿野",
               "arrival": "08:20",
               "departure": "08:21",
-              "status": null
+              "status": "誤點 1 分"
             },
             {
               "name": "臺東",
@@ -275,7 +275,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T23:20:25.638Z",
+          "statusCheckedAt": "2026-12-29T00:16:11.707Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/29&trainNo=306"
         },
         {
@@ -452,7 +452,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T23:20:28.180Z",
+          "statusCheckedAt": "2026-12-29T00:16:14.385Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/29&trainNo=4537"
         },
         {
@@ -635,7 +635,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T23:20:30.761Z",
+          "statusCheckedAt": "2026-12-29T00:16:17.064Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/29&trainNo=431"
         },
         {
@@ -740,7 +740,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-28T23:20:33.378Z",
+          "statusCheckedAt": "2026-12-29T00:16:19.720Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2026/12/29&trainNo=4543"
         }
       ],
@@ -759,12 +759,12 @@
               "departure": "05:50",
               "arrival": "08:18",
               "summary": "普悠瑪 203 ( 花蓮 → 樹林 ) 學生7折",
-              "status": null,
+              "status": "誤點 2 分",
               "lastReported": {
-                "name": "七堵",
-                "arrival": "07:50",
-                "departure": "07:51",
-                "status": "準點"
+                "name": "臺北",
+                "arrival": "08:18",
+                "departure": "08:23",
+                "status": "誤點 2 分"
               },
               "milestones": [
                 {
@@ -783,16 +783,16 @@
                   "name": "宜蘭",
                   "arrival": "06:57",
                   "departure": "06:59",
-                  "status": "誤點 1 分"
+                  "status": null
                 },
                 {
                   "name": "臺北",
                   "arrival": "08:18",
                   "departure": "08:23",
-                  "status": null
+                  "status": "誤點 2 分"
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:20:37.488Z"
+              "statusCheckedAt": "2026-12-29T00:16:24.690Z"
             },
             {
               "title": "區間快 4013",
@@ -803,10 +803,10 @@
               "summary": "區間快 4013 ( 花蓮 → 樹林 )",
               "status": null,
               "lastReported": {
-                "name": "羅東",
-                "arrival": "07:22",
-                "departure": "07:23",
-                "status": "準點"
+                "name": "雙溪",
+                "arrival": "08:20",
+                "departure": "08:21",
+                "status": "誤點 1 分"
               },
               "milestones": [
                 {
@@ -819,7 +819,7 @@
                   "name": "羅東",
                   "arrival": "07:22",
                   "departure": "07:23",
-                  "status": "準點"
+                  "status": null
                 },
                 {
                   "name": "宜蘭",
@@ -834,7 +834,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:20:40.009Z"
+              "statusCheckedAt": "2026-12-29T00:16:27.407Z"
             },
             {
               "title": "普悠瑪 401",
@@ -843,11 +843,11 @@
               "departure": "06:36",
               "arrival": "08:48",
               "summary": "普悠瑪 401 ( 臺東 → 樹林 ) 學生8折",
-              "status": null,
+              "status": "準點",
               "lastReported": {
-                "name": "宜蘭",
-                "arrival": "07:37",
-                "departure": "07:38",
+                "name": "臺北",
+                "arrival": "08:48",
+                "departure": "08:50",
                 "status": "準點"
               },
               "milestones": [
@@ -861,22 +861,22 @@
                   "name": "花蓮",
                   "arrival": "06:33",
                   "departure": "06:36",
-                  "status": "誤點 1 分"
+                  "status": null
                 },
                 {
                   "name": "宜蘭",
                   "arrival": "07:37",
                   "departure": "07:38",
-                  "status": "準點"
+                  "status": "誤點 1 分"
                 },
                 {
                   "name": "臺北",
                   "arrival": "08:48",
                   "departure": "08:50",
-                  "status": null
+                  "status": "準點"
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:20:42.571Z"
+              "statusCheckedAt": "2026-12-29T00:16:30.083Z"
             },
             {
               "title": "自強(3000) 207",
@@ -887,23 +887,23 @@
               "summary": "自強(3000) 207 ( 壽豐 → 樹林 ) 學生7折",
               "status": null,
               "lastReported": {
-                "name": "花蓮",
-                "arrival": "07:27",
-                "departure": "07:30",
-                "status": "準點"
+                "name": "羅東",
+                "arrival": "08:32",
+                "departure": "08:34",
+                "status": "誤點 1 分"
               },
               "milestones": [
                 {
                   "name": "花蓮",
                   "arrival": "07:27",
                   "departure": "07:30",
-                  "status": "準點"
+                  "status": null
                 },
                 {
                   "name": "羅東",
                   "arrival": "08:32",
                   "departure": "08:34",
-                  "status": null
+                  "status": "誤點 1 分"
                 },
                 {
                   "name": "宜蘭",
@@ -918,7 +918,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:20:45.088Z"
+              "statusCheckedAt": "2026-12-29T00:16:32.730Z"
             },
             {
               "title": "自強 209",
@@ -1157,7 +1157,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T23:20:45.088Z",
+          "checkedAt": "2026-12-29T00:16:32.730Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1174,12 +1174,12 @@
               "departure": "06:05",
               "arrival": "08:19",
               "summary": "普悠瑪 402 ( 樹林 → 知本 ) 學生7折",
-              "status": null,
+              "status": "準點",
               "lastReported": {
-                "name": "羅東",
-                "arrival": "07:21",
-                "departure": "07:23",
-                "status": "誤點 1 分"
+                "name": "花蓮",
+                "arrival": "08:19",
+                "departure": "08:22",
+                "status": "準點"
               },
               "milestones": [
                 {
@@ -1192,19 +1192,19 @@
                   "name": "宜蘭",
                   "arrival": "07:13",
                   "departure": "07:15",
-                  "status": "誤點 1 分"
+                  "status": null
                 },
                 {
                   "name": "羅東",
                   "arrival": "07:21",
                   "departure": "07:23",
-                  "status": "誤點 1 分"
+                  "status": "誤點 2 分"
                 },
                 {
                   "name": "花蓮",
                   "arrival": "08:19",
                   "departure": "08:22",
-                  "status": null
+                  "status": "準點"
                 },
                 {
                   "name": "臺東",
@@ -1213,7 +1213,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:20:52.527Z"
+              "statusCheckedAt": "2026-12-29T00:16:39.673Z"
             },
             {
               "title": "自強(3000) 406",
@@ -1222,12 +1222,12 @@
               "departure": "06:30",
               "arrival": "08:57",
               "summary": "自強(3000) 406 ( 樹林 → 臺東 ) 學生5折",
-              "status": null,
+              "status": "準點",
               "lastReported": {
-                "name": "宜蘭",
-                "arrival": "07:50",
-                "departure": "07:51",
-                "status": "誤點 1 分"
+                "name": "花蓮",
+                "arrival": "08:57",
+                "departure": "09:01",
+                "status": "準點"
               },
               "milestones": [
                 {
@@ -1240,19 +1240,19 @@
                   "name": "宜蘭",
                   "arrival": "07:50",
                   "departure": "07:51",
-                  "status": "誤點 1 分"
+                  "status": null
                 },
                 {
                   "name": "羅東",
                   "arrival": "07:58",
                   "departure": "08:00",
-                  "status": null
+                  "status": "誤點 1 分"
                 },
                 {
                   "name": "花蓮",
                   "arrival": "08:57",
                   "departure": "09:01",
-                  "status": null
+                  "status": "準點"
                 },
                 {
                   "name": "臺東",
@@ -1261,7 +1261,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:20:55.033Z"
+              "statusCheckedAt": "2026-12-29T00:16:42.331Z"
             },
             {
               "title": "自強(3000) 408",
@@ -1270,11 +1270,11 @@
               "departure": "07:20",
               "arrival": "09:35",
               "summary": "自強(3000) 408 ( 樹林 → 臺東 ) 學生7折",
-              "status": null,
+              "status": "準點",
               "lastReported": {
-                "name": "松山",
-                "arrival": "07:26",
-                "departure": "07:27",
+                "name": "花蓮",
+                "arrival": "09:35",
+                "departure": "09:38",
                 "status": "準點"
               },
               "milestones": [
@@ -1282,13 +1282,13 @@
                   "name": "臺北",
                   "arrival": "07:13",
                   "departure": "07:20",
-                  "status": "準點"
+                  "status": null
                 },
                 {
                   "name": "花蓮",
                   "arrival": "09:35",
                   "departure": "09:38",
-                  "status": null
+                  "status": "準點"
                 },
                 {
                   "name": "臺東",
@@ -1297,7 +1297,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:20:57.538Z"
+              "statusCheckedAt": "2026-12-29T00:16:45.415Z"
             },
             {
               "title": "自強 272",
@@ -1308,17 +1308,17 @@
               "summary": "自強 272 ( 苗栗 → 花蓮 ) 學生5折",
               "status": null,
               "lastReported": {
-                "name": "臺北",
-                "arrival": "07:20",
-                "departure": "07:24",
-                "status": "誤點 4 分"
+                "name": "雙溪",
+                "arrival": "08:24",
+                "departure": "08:26",
+                "status": "誤點 1 分"
               },
               "milestones": [
                 {
                   "name": "臺北",
                   "arrival": "07:20",
                   "departure": "07:24",
-                  "status": "誤點 4 分"
+                  "status": null
                 },
                 {
                   "name": "宜蘭",
@@ -1339,7 +1339,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:21:00.037Z"
+              "statusCheckedAt": "2026-12-29T00:16:48.867Z"
             },
             {
               "title": "自強(3000) 410",
@@ -1524,61 +1524,13 @@
               "departure": "19:00",
               "arrival": "22:31",
               "summary": "區間快 4046 ( 新豐 → 花蓮 )"
-            },
-            {
-              "title": "太魯閣 248",
-              "no": "248",
-              "type": "太魯閣",
-              "departure": "19:25",
-              "arrival": "21:43",
-              "summary": "太魯閣 248 ( 樹林 → 花蓮 ) 學生7折"
-            },
-            {
-              "title": "普悠瑪 448",
-              "no": "448",
-              "type": "普悠瑪",
-              "departure": "20:04",
-              "arrival": "22:21",
-              "summary": "普悠瑪 448 ( 樹林 → 臺東 ) 學生7折"
-            },
-            {
-              "title": "自強(3000) 252",
-              "no": "252",
-              "type": "自強(3000)",
-              "departure": "20:40",
-              "arrival": "23:11",
-              "summary": "自強(3000) 252 ( 樹林 → 壽豐 ) 學生5折"
-            },
-            {
-              "title": "莒光 554",
-              "no": "554",
-              "type": "莒光",
-              "departure": "21:05",
-              "arrival": "00:53",
-              "summary": "莒光 554 ( 潮州 → 花蓮 ) 學生5折"
-            },
-            {
-              "title": "普悠瑪 288",
-              "no": "288",
-              "type": "普悠瑪",
-              "departure": "21:20",
-              "arrival": "23:39",
-              "summary": "普悠瑪 288 ( 彰化 → 花蓮 ) 學生7折"
-            },
-            {
-              "title": "普悠瑪 256",
-              "no": "256",
-              "type": "普悠瑪",
-              "departure": "22:01",
-              "arrival": "00:24",
-              "summary": "普悠瑪 256 ( 樹林 → 花蓮 ) 學生5折"
             }
           ],
           "window": [
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T23:21:00.037Z",
+          "checkedAt": "2026-12-29T00:16:48.867Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1610,41 +1562,7 @@
               "type": "區間快",
               "departure": "06:05",
               "arrival": "07:22",
-              "summary": "區間快 4013 ( 花蓮 → 樹林 )",
-              "status": "準點",
-              "lastReported": {
-                "name": "羅東",
-                "arrival": "07:22",
-                "departure": "07:23",
-                "status": "準點"
-              },
-              "milestones": [
-                {
-                  "name": "花蓮",
-                  "arrival": "06:05",
-                  "departure": "06:05",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "07:22",
-                  "departure": "07:23",
-                  "status": "準點"
-                },
-                {
-                  "name": "宜蘭",
-                  "arrival": "07:30",
-                  "departure": "07:32",
-                  "status": null
-                },
-                {
-                  "name": "臺北",
-                  "arrival": "09:15",
-                  "departure": "09:17",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T23:21:07.689Z"
+              "summary": "區間快 4013 ( 花蓮 → 樹林 )"
             },
             {
               "title": "自強(3000) 207",
@@ -1653,25 +1571,25 @@
               "departure": "07:30",
               "arrival": "08:32",
               "summary": "自強(3000) 207 ( 壽豐 → 樹林 ) 學生7折",
-              "status": null,
+              "status": "誤點 1 分",
               "lastReported": {
-                "name": "花蓮",
-                "arrival": "07:27",
-                "departure": "07:30",
-                "status": "準點"
+                "name": "羅東",
+                "arrival": "08:32",
+                "departure": "08:34",
+                "status": "誤點 1 分"
               },
               "milestones": [
                 {
                   "name": "花蓮",
                   "arrival": "07:27",
                   "departure": "07:30",
-                  "status": "準點"
+                  "status": null
                 },
                 {
                   "name": "羅東",
                   "arrival": "08:32",
                   "departure": "08:34",
-                  "status": null
+                  "status": "誤點 1 分"
                 },
                 {
                   "name": "宜蘭",
@@ -1686,7 +1604,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:21:10.678Z"
+              "statusCheckedAt": "2026-12-29T00:16:56.381Z"
             },
             {
               "title": "區間 4133",
@@ -1696,7 +1614,12 @@
               "arrival": "09:20",
               "summary": "區間 4133 ( 花蓮 → 宜蘭 )",
               "status": null,
-              "lastReported": null,
+              "lastReported": {
+                "name": "和平",
+                "arrival": "08:18",
+                "departure": "08:25",
+                "status": "誤點 1 分"
+              },
               "milestones": [
                 {
                   "name": "花蓮",
@@ -1717,7 +1640,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:21:13.435Z"
+              "statusCheckedAt": "2026-12-29T00:16:59.402Z"
             },
             {
               "title": "自強 209",
@@ -1727,13 +1650,18 @@
               "arrival": "09:12",
               "summary": "自強 209 ( 花蓮 → 樹林 ) 學生5折",
               "status": null,
-              "lastReported": null,
+              "lastReported": {
+                "name": "蘇澳新",
+                "arrival": "09:02",
+                "departure": "09:03",
+                "status": "準點"
+              },
               "milestones": [
                 {
                   "name": "花蓮",
                   "arrival": "08:04",
                   "departure": "08:04",
-                  "status": null
+                  "status": "誤點 1 分"
                 },
                 {
                   "name": "羅東",
@@ -1754,7 +1682,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:21:16.204Z"
+              "statusCheckedAt": "2026-12-29T00:17:02.475Z"
             },
             {
               "title": "自強(3000) 407",
@@ -1762,7 +1690,47 @@
               "type": "自強(3000)",
               "departure": "08:57",
               "arrival": "09:58",
-              "summary": "自強(3000) 407 ( 臺東 → 樹林 ) 學生7折"
+              "summary": "自強(3000) 407 ( 臺東 → 樹林 ) 學生7折",
+              "status": null,
+              "lastReported": {
+                "name": "鳳林",
+                "arrival": "08:17",
+                "departure": "08:19",
+                "status": "誤點 8 分"
+              },
+              "milestones": [
+                {
+                  "name": "臺東",
+                  "arrival": "06:45",
+                  "departure": "06:45",
+                  "status": null
+                },
+                {
+                  "name": "花蓮",
+                  "arrival": "08:53",
+                  "departure": "08:57",
+                  "status": null
+                },
+                {
+                  "name": "羅東",
+                  "arrival": "09:58",
+                  "departure": "10:00",
+                  "status": null
+                },
+                {
+                  "name": "宜蘭",
+                  "arrival": "10:06",
+                  "departure": "10:08",
+                  "status": null
+                },
+                {
+                  "name": "臺北",
+                  "arrival": "11:28",
+                  "departure": "11:31",
+                  "status": null
+                }
+              ],
+              "statusCheckedAt": "2026-12-29T00:17:05.550Z"
             },
             {
               "title": "區間 4161",
@@ -1931,93 +1899,13 @@
               "departure": "17:23",
               "arrival": "18:21",
               "summary": "自強(3000) 431 ( 新左營 → 樹林 ) 學生8折"
-            },
-            {
-              "title": "區間 4227",
-              "no": "4227",
-              "type": "區間",
-              "departure": "17:33",
-              "arrival": "19:32",
-              "summary": "區間 4227 ( 花蓮 → 宜蘭 )"
-            },
-            {
-              "title": "自強(3000) 283",
-              "no": "283",
-              "type": "自強(3000)",
-              "departure": "17:43",
-              "arrival": "18:41",
-              "summary": "自強(3000) 283 ( 壽豐 → 斗六 ) 學生5折"
-            },
-            {
-              "title": "自強(3000) 285",
-              "no": "285",
-              "type": "自強(3000)",
-              "departure": "18:15",
-              "arrival": "19:13",
-              "summary": "自強(3000) 285 ( 花蓮 → 彰化 ) 學生5折"
-            },
-            {
-              "title": "普悠瑪 235",
-              "no": "235",
-              "type": "普悠瑪",
-              "departure": "18:32",
-              "arrival": "19:40",
-              "summary": "普悠瑪 235 ( 花蓮 → 樹林 ) 學生5折"
-            },
-            {
-              "title": "自強(3000) 439",
-              "no": "439",
-              "type": "自強(3000)",
-              "departure": "19:06",
-              "arrival": "20:04",
-              "summary": "自強(3000) 439 ( 臺東 → 樹林 ) 學生7折"
-            },
-            {
-              "title": "區間快 4037",
-              "no": "4037",
-              "type": "區間快",
-              "departure": "19:24",
-              "arrival": "20:53",
-              "summary": "區間快 4037 ( 花蓮 → 桃園 )"
-            },
-            {
-              "title": "區間 4247",
-              "no": "4247",
-              "type": "區間",
-              "departure": "20:25",
-              "arrival": "22:03",
-              "summary": "區間 4247 ( 花蓮 → 宜蘭 )"
-            },
-            {
-              "title": "自強(3000) 445",
-              "no": "445",
-              "type": "自強(3000)",
-              "departure": "20:36",
-              "arrival": "21:37",
-              "summary": "自強(3000) 445 ( 新左營 → 樹林 ) 學生5折"
-            },
-            {
-              "title": "區間快 4041",
-              "no": "4041",
-              "type": "區間快",
-              "departure": "21:20",
-              "arrival": "22:29",
-              "summary": "區間快 4041 ( 臺東 → 樹林 )"
-            },
-            {
-              "title": "普悠瑪 447",
-              "no": "447",
-              "type": "普悠瑪",
-              "departure": "21:53",
-              "arrival": "22:49",
-              "summary": "普悠瑪 447 ( 臺東 → 樹林 ) 學生5折"
             }
           ],
           "window": [
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T23:21:16.204Z",
+          "checkedAt": "2026-12-29T00:17:05.550Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -2041,41 +1929,7 @@
               "type": "區間",
               "departure": "06:06",
               "arrival": "07:43",
-              "summary": "區間 4516 ( 宜蘭 → 臺東 )",
-              "status": null,
-              "lastReported": {
-                "name": "新城",
-                "arrival": "07:23",
-                "departure": "07:26",
-                "status": "準點"
-              },
-              "milestones": [
-                {
-                  "name": "宜蘭",
-                  "arrival": "05:54",
-                  "departure": "05:54",
-                  "status": null
-                },
-                {
-                  "name": "羅東",
-                  "arrival": "06:05",
-                  "departure": "06:06",
-                  "status": null
-                },
-                {
-                  "name": "花蓮",
-                  "arrival": "07:43",
-                  "departure": "07:53",
-                  "status": null
-                },
-                {
-                  "name": "臺東",
-                  "arrival": "11:30",
-                  "departure": "11:30",
-                  "status": null
-                }
-              ],
-              "statusCheckedAt": "2026-12-28T23:21:22.885Z"
+              "summary": "區間 4516 ( 宜蘭 → 臺東 )"
             },
             {
               "title": "區間 4114",
@@ -2086,9 +1940,9 @@
               "summary": "區間 4114 ( 宜蘭 → 花蓮 )",
               "status": null,
               "lastReported": {
-                "name": "南澳",
-                "arrival": "07:27",
-                "departure": "07:28",
+                "name": "新城",
+                "arrival": "08:18",
+                "departure": "08:20",
                 "status": "準點"
               },
               "milestones": [
@@ -2111,7 +1965,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:21:25.651Z"
+              "statusCheckedAt": "2026-12-29T00:17:12.928Z"
             },
             {
               "title": "普悠瑪 402",
@@ -2144,7 +1998,7 @@
                   "name": "羅東",
                   "arrival": "07:21",
                   "departure": "07:23",
-                  "status": "準點"
+                  "status": "誤點 2 分"
                 },
                 {
                   "name": "花蓮",
@@ -2159,7 +2013,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:21:28.420Z"
+              "statusCheckedAt": "2026-12-29T00:17:16.008Z"
             },
             {
               "title": "區間 4124",
@@ -2170,10 +2024,10 @@
               "summary": "區間 4124 ( 頭城 → 花蓮 )",
               "status": null,
               "lastReported": {
-                "name": "礁溪",
-                "arrival": "07:25",
-                "departure": "07:26",
-                "status": "誤點 1 分"
+                "name": "東澳",
+                "arrival": "08:18",
+                "departure": "08:20",
+                "status": "準點"
               },
               "milestones": [
                 {
@@ -2195,7 +2049,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-28T23:21:31.192Z"
+              "statusCheckedAt": "2026-12-29T00:17:19.071Z"
             },
             {
               "title": "自強(3000) 406",
@@ -2203,7 +2057,47 @@
               "type": "自強(3000)",
               "departure": "08:00",
               "arrival": "08:57",
-              "summary": "自強(3000) 406 ( 樹林 → 臺東 ) 學生5折"
+              "summary": "自強(3000) 406 ( 樹林 → 臺東 ) 學生5折",
+              "status": "準點",
+              "lastReported": {
+                "name": "花蓮",
+                "arrival": "08:57",
+                "departure": "09:01",
+                "status": "準點"
+              },
+              "milestones": [
+                {
+                  "name": "臺北",
+                  "arrival": "06:27",
+                  "departure": "06:30",
+                  "status": null
+                },
+                {
+                  "name": "宜蘭",
+                  "arrival": "07:50",
+                  "departure": "07:51",
+                  "status": null
+                },
+                {
+                  "name": "羅東",
+                  "arrival": "07:58",
+                  "departure": "08:00",
+                  "status": "誤點 1 分"
+                },
+                {
+                  "name": "花蓮",
+                  "arrival": "08:57",
+                  "departure": "09:01",
+                  "status": "準點"
+                },
+                {
+                  "name": "臺東",
+                  "arrival": "11:02",
+                  "departure": "11:02",
+                  "status": null
+                }
+              ],
+              "statusCheckedAt": "2026-12-29T00:17:22.151Z"
             },
             {
               "title": "自強(3000) 410",
@@ -2474,7 +2368,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-28T23:21:31.192Z",
+          "checkedAt": "2026-12-29T00:17:22.151Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         }
       ]
@@ -5366,10 +5260,10 @@
       ]
     }
   },
-  "attemptedAt": "2026-12-28T23:20:18.512Z",
+  "attemptedAt": "2026-12-29T00:16:03.235Z",
   "errors": [],
   "rail": {
     "text": "全線運行正常。",
-    "checkedAt": "2026-12-28T23:22:09.008Z"
+    "checkedAt": "2026-12-29T00:17:25.283Z"
   }
 }
