@@ -1,7 +1,7 @@
 {
   "days": {
     "2027-01-01": {
-      "checkedAt": "2026-12-31T20:32:13.609Z",
+      "checkedAt": "2026-12-31T20:44:48.793Z",
       "trains": [
         {
           "no": "4514",
@@ -105,7 +105,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-31T20:31:15.294Z",
+          "statusCheckedAt": "2026-12-31T20:43:47.522Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2027/01/01&trainNo=4514"
         },
         {
@@ -270,7 +270,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-31T20:31:18.262Z",
+          "statusCheckedAt": "2026-12-31T20:43:50.505Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2027/01/01&trainNo=306"
         },
         {
@@ -447,7 +447,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-31T20:31:21.177Z",
+          "statusCheckedAt": "2026-12-31T20:43:53.449Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2027/01/01&trainNo=4537"
         },
         {
@@ -630,7 +630,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-31T20:31:24.095Z",
+          "statusCheckedAt": "2026-12-31T20:43:56.268Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2027/01/01&trainNo=431"
         },
         {
@@ -735,7 +735,7 @@
               "status": null
             }
           ],
-          "statusCheckedAt": "2026-12-31T20:31:26.926Z",
+          "statusCheckedAt": "2026-12-31T20:43:59.195Z",
           "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytrainno?rideDate=2027/01/01&trainNo=4543"
         }
       ],
@@ -782,7 +782,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-31T20:31:33.128Z"
+              "statusCheckedAt": "2026-12-31T20:44:04.721Z"
             },
             {
               "title": "區間快 4013",
@@ -819,7 +819,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-31T20:31:35.846Z"
+              "statusCheckedAt": "2026-12-31T20:44:07.491Z"
             },
             {
               "title": "普悠瑪 401",
@@ -827,7 +827,36 @@
               "type": "普悠瑪",
               "departure": "06:36",
               "arrival": "08:48",
-              "summary": "普悠瑪 401 ( 臺東 → 樹林 ) 學生8折"
+              "summary": "普悠瑪 401 ( 臺東 → 樹林 ) 學生8折",
+              "status": null,
+              "lastReported": null,
+              "milestones": [
+                {
+                  "name": "臺東",
+                  "arrival": "04:55",
+                  "departure": "04:55",
+                  "status": null
+                },
+                {
+                  "name": "花蓮",
+                  "arrival": "06:33",
+                  "departure": "06:36",
+                  "status": null
+                },
+                {
+                  "name": "宜蘭",
+                  "arrival": "07:37",
+                  "departure": "07:38",
+                  "status": null
+                },
+                {
+                  "name": "臺北",
+                  "arrival": "08:48",
+                  "departure": "08:50",
+                  "status": null
+                }
+              ],
+              "statusCheckedAt": "2026-12-31T20:44:10.250Z"
             },
             {
               "title": "自強(3000) 207",
@@ -1138,7 +1167,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-31T20:31:35.846Z",
+          "checkedAt": "2026-12-31T20:44:10.250Z",
           "url": "https://www.trc.com.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1197,7 +1226,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-31T20:31:42.038Z"
+              "statusCheckedAt": "2026-12-31T20:44:17.755Z"
             },
             {
               "title": "自強(3000) 406",
@@ -1240,7 +1269,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-31T20:31:44.912Z"
+              "statusCheckedAt": "2026-12-31T20:44:20.968Z"
             },
             {
               "title": "自強(3000) 408",
@@ -1559,7 +1588,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-31T20:31:44.912Z",
+          "checkedAt": "2026-12-31T20:44:20.968Z",
           "url": "https://www.trc.com.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -1598,7 +1627,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-31T20:31:53.714Z"
+              "statusCheckedAt": "2026-12-31T20:44:28.494Z"
             },
             {
               "title": "普悠瑪 203",
@@ -1635,7 +1664,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-31T20:31:56.660Z"
+              "statusCheckedAt": "2026-12-31T20:44:31.522Z"
             },
             {
               "title": "區間快 4013",
@@ -1672,7 +1701,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-31T20:31:59.654Z"
+              "statusCheckedAt": "2026-12-31T20:44:34.523Z"
             },
             {
               "title": "自強(3000) 207",
@@ -1999,7 +2028,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-31T20:31:59.654Z",
+          "checkedAt": "2026-12-31T20:44:34.523Z",
           "url": "https://www.trc.com.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         },
         {
@@ -2046,7 +2075,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-31T20:32:08.424Z"
+              "statusCheckedAt": "2026-12-31T20:44:43.554Z"
             },
             {
               "title": "區間 4516",
@@ -2083,7 +2112,7 @@
                   "status": null
                 }
               ],
-              "statusCheckedAt": "2026-12-31T20:32:11.600Z"
+              "statusCheckedAt": "2026-12-31T20:44:46.784Z"
             },
             {
               "title": "區間 4114",
@@ -2418,7 +2447,7 @@
             "00:00",
             "23:59"
           ],
-          "checkedAt": "2026-12-31T20:32:11.600Z",
+          "checkedAt": "2026-12-31T20:44:46.784Z",
           "url": "https://www.trc.com.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         }
       ]
@@ -5510,10 +5539,10 @@
       ]
     }
   },
-  "attemptedAt": "2026-12-31T20:31:08.244Z",
+  "attemptedAt": "2026-12-31T20:43:39.315Z",
   "errors": [],
   "rail": {
     "text": "全線運行正常。",
-    "checkedAt": "2026-12-31T20:32:56.067Z"
+    "checkedAt": "2026-12-31T20:44:50.074Z"
   }
 }
