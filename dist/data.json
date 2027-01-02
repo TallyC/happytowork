@@ -2161,7 +2161,8 @@
           "checkedAt": "2027-01-02T02:07:59.933Z",
           "url": "https://www.trc.com.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         }
-      ]
+      ],
+      "error": true
     },
     "2027-01-03": {
       "checkedAt": "2027-01-01T20:59:06.329Z",
@@ -3139,107 +3140,20 @@
           "checkedAt": "2027-01-01T20:59:04.325Z",
           "url": "https://www.trc.com.tw/tra-tip-web/tip/tip001/tip112/querybytime"
         }
-      ]
+      ],
+      "error": true
     }
   },
   "weather": {
     "吉安鄉": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001505",
-      "checkedAt": "2027-01-02T02:08:09.794Z",
+      "checkedAt": "2027-01-02T13:04:54.147Z",
       "hours": [
-        {
-          "date": "2027-01-02",
-          "time": "10:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "11:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "12:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "13:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "14:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "15:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "16:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "17:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "18:00",
-          "temperature": "15",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "19:00",
-          "temperature": "15",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "20:00",
-          "temperature": "15",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
         {
           "date": "2027-01-02",
           "time": "21:00",
           "temperature": "15",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
@@ -3247,63 +3161,63 @@
           "date": "2027-01-02",
           "time": "22:00",
           "temperature": "15",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-02",
           "time": "23:00",
-          "temperature": "15",
-          "rain": "20%",
+          "temperature": "14",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "00:00",
-          "temperature": "15",
+          "temperature": "14",
           "rain": "20%",
           "description": "陰",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "01:00",
-          "temperature": "15",
+          "temperature": "14",
           "rain": "20%",
           "description": "陰",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "02:00",
-          "temperature": "15",
+          "temperature": "14",
           "rain": "20%",
           "description": "陰",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "03:00",
-          "temperature": "15",
-          "rain": "20%",
+          "temperature": "14",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "04:00",
-          "temperature": "15",
-          "rain": "20%",
+          "temperature": "14",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "05:00",
-          "temperature": "15",
-          "rain": "20%",
+          "temperature": "14",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
@@ -3311,31 +3225,31 @@
           "date": "2027-01-03",
           "time": "06:00",
           "temperature": "14",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "07:00",
           "temperature": "14",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "08:00",
           "temperature": "15",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "09:00",
-          "temperature": "16",
-          "rain": "20%",
+          "temperature": "15",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
@@ -3343,31 +3257,87 @@
           "date": "2027-01-03",
           "time": "10:00",
           "temperature": "16",
-          "rain": "20%",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "11:00",
+          "temperature": "16",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "12:00",
-          "temperature": "17",
-          "rain": "20%",
-          "description": "多雲",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "13:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "15:00",
           "temperature": "16",
-          "rain": "20%",
-          "description": "多雲",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "16:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "17:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "18:00",
           "temperature": "16",
-          "rain": "20%",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "20:00",
+          "temperature": "16",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
@@ -3375,25 +3345,25 @@
           "date": "2027-01-03",
           "time": "21:00",
           "temperature": "16",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "00:00",
-          "temperature": "16",
+          "temperature": "15",
           "rain": "10%",
           "description": "多雲",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-04",
           "time": "03:00",
-          "temperature": "16",
+          "temperature": "15",
           "rain": "10%",
           "description": "多雲",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-04",
@@ -3408,46 +3378,46 @@
           "time": "09:00",
           "temperature": "18",
           "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
+          "description": "多雲",
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-04",
           "time": "12:00",
           "temperature": "20",
-          "rain": "30%",
-          "description": "短暫雨",
+          "rain": "10%",
+          "description": "晴",
           "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "15:00",
           "temperature": "19",
-          "rain": "30%",
-          "description": "短暫雨",
+          "rain": "20%",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "18:00",
           "temperature": "18",
-          "rain": "30%",
-          "description": "短暫雨",
+          "rain": "20%",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "21:00",
-          "temperature": "18",
-          "rain": "30%",
-          "description": "短暫雨",
-          "wind": "2 級"
+          "temperature": "17",
+          "rain": "20%",
+          "description": "陰",
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-05",
           "time": "00:00",
           "temperature": "17",
-          "rain": "50%",
+          "rain": "30%",
           "description": "短暫雨",
           "wind": "2 級"
         },
@@ -3455,7 +3425,7 @@
           "date": "2027-01-05",
           "time": "03:00",
           "temperature": "17",
-          "rain": "60%",
+          "rain": "30%",
           "description": "短暫雨",
           "wind": "2 級"
         },
@@ -3463,15 +3433,47 @@
           "date": "2027-01-05",
           "time": "06:00",
           "temperature": "16",
-          "rain": "60%",
+          "rain": "30%",
           "description": "短暫雨",
           "wind": "2 級"
         },
         {
           "date": "2027-01-05",
           "time": "09:00",
+          "temperature": "17",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "12:00",
           "temperature": "18",
-          "rain": "60%",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "15:00",
+          "temperature": "18",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "18:00",
+          "temperature": "17",
+          "rain": "40%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "21:00",
+          "temperature": "17",
+          "rain": "30%",
           "description": "短暫雨",
           "wind": "2 級"
         }
@@ -3479,125 +3481,37 @@
     },
     "瑞穗鄉": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001509",
-      "checkedAt": "2027-01-02T02:08:13.855Z",
+      "checkedAt": "2027-01-02T13:04:58.179Z",
       "hours": [
-        {
-          "date": "2027-01-02",
-          "time": "10:00",
-          "temperature": "15",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "11:00",
-          "temperature": "15",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "12:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "13:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "14:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "15:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "16:00",
-          "temperature": "15",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "17:00",
-          "temperature": "15",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "18:00",
-          "temperature": "14",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "19:00",
-          "temperature": "14",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "20:00",
-          "temperature": "14",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "≤1 級"
-        },
         {
           "date": "2027-01-02",
           "time": "21:00",
           "temperature": "14",
-          "rain": "20%",
-          "description": "多雲",
+          "rain": "10%",
+          "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2027-01-02",
           "time": "22:00",
           "temperature": "14",
-          "rain": "20%",
-          "description": "多雲",
+          "rain": "10%",
+          "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2027-01-02",
           "time": "23:00",
           "temperature": "14",
-          "rain": "20%",
-          "description": "多雲",
+          "rain": "10%",
+          "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "00:00",
-          "temperature": "14",
-          "rain": "20%",
+          "temperature": "13",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -3605,7 +3519,7 @@
           "date": "2027-01-03",
           "time": "01:00",
           "temperature": "13",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -3613,7 +3527,7 @@
           "date": "2027-01-03",
           "time": "02:00",
           "temperature": "13",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -3621,7 +3535,7 @@
           "date": "2027-01-03",
           "time": "03:00",
           "temperature": "13",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -3629,7 +3543,7 @@
           "date": "2027-01-03",
           "time": "04:00",
           "temperature": "13",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -3637,7 +3551,7 @@
           "date": "2027-01-03",
           "time": "05:00",
           "temperature": "13",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -3645,31 +3559,31 @@
           "date": "2027-01-03",
           "time": "06:00",
           "temperature": "13",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "07:00",
           "temperature": "13",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "08:00",
           "temperature": "13",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "09:00",
           "temperature": "14",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -3677,7 +3591,15 @@
           "date": "2027-01-03",
           "time": "10:00",
           "temperature": "15",
-          "rain": "20%",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "11:00",
+          "temperature": "15",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -3685,23 +3607,71 @@
           "date": "2027-01-03",
           "time": "12:00",
           "temperature": "16",
-          "rain": "20%",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "13:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:00",
+          "temperature": "16",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "15:00",
-          "temperature": "16",
-          "rain": "20%",
+          "temperature": "15",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "16:00",
+          "temperature": "15",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "17:00",
+          "temperature": "15",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
         {
           "date": "2027-01-03",
           "time": "18:00",
-          "temperature": "15",
-          "rain": "20%",
+          "temperature": "14",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:00",
+          "temperature": "14",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "20:00",
+          "temperature": "14",
+          "rain": "10%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -3709,7 +3679,7 @@
           "date": "2027-01-03",
           "time": "21:00",
           "temperature": "14",
-          "rain": "20%",
+          "rain": "0%",
           "description": "陰",
           "wind": "≤1 級"
         },
@@ -3724,7 +3694,7 @@
         {
           "date": "2027-01-04",
           "time": "03:00",
-          "temperature": "14",
+          "temperature": "13",
           "rain": "10%",
           "description": "晴",
           "wind": "≤1 級"
@@ -3735,12 +3705,12 @@
           "temperature": "13",
           "rain": "10%",
           "description": "晴",
-          "wind": "2 級"
+          "wind": "≤1 級"
         },
         {
           "date": "2027-01-04",
           "time": "09:00",
-          "temperature": "16",
+          "temperature": "15",
           "rain": "10%",
           "description": "多雲",
           "wind": "≤1 級"
@@ -3749,46 +3719,46 @@
           "date": "2027-01-04",
           "time": "12:00",
           "temperature": "20",
-          "rain": "20%",
-          "description": "晴",
+          "rain": "10%",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "15:00",
-          "temperature": "20",
+          "temperature": "19",
           "rain": "20%",
-          "description": "晴",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "18:00",
-          "temperature": "18",
-          "rain": "30%",
-          "description": "短暫雨",
+          "temperature": "17",
+          "rain": "20%",
+          "description": "多雲",
           "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "21:00",
           "temperature": "17",
-          "rain": "30%",
-          "description": "短暫雨",
+          "rain": "20%",
+          "description": "多雲",
           "wind": "≤1 級"
         },
         {
           "date": "2027-01-05",
           "time": "00:00",
           "temperature": "16",
-          "rain": "30%",
-          "description": "短暫雨",
+          "rain": "20%",
+          "description": "多雲",
           "wind": "≤1 級"
         },
         {
           "date": "2027-01-05",
           "time": "03:00",
-          "temperature": "16",
+          "temperature": "15",
           "rain": "30%",
           "description": "短暫雨",
           "wind": "≤1 級"
@@ -3797,140 +3767,84 @@
           "date": "2027-01-05",
           "time": "06:00",
           "temperature": "15",
-          "rain": "30%",
-          "description": "短暫雨",
+          "rain": "20%",
+          "description": "多雲",
           "wind": "≤1 級"
         },
         {
           "date": "2027-01-05",
           "time": "09:00",
           "temperature": "16",
-          "rain": "40%",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "12:00",
+          "temperature": "18",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "15:00",
+          "temperature": "18",
+          "rain": "30%",
           "description": "短暫雨",
           "wind": "2 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "18:00",
+          "temperature": "17",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "≤1 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "21:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "多雲",
+          "wind": "≤1 級"
         }
       ]
     },
     "花蓮市": {
       "url": "https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1001501",
-      "checkedAt": "2027-01-02T02:08:17.688Z",
+      "checkedAt": "2027-01-02T13:05:02.297Z",
       "hours": [
         {
           "date": "2027-01-02",
-          "time": "10:00",
-          "temperature": "16",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "11:00",
-          "temperature": "17",
-          "rain": "10%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "12:00",
-          "temperature": "17",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "13:00",
-          "temperature": "17",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "14:00",
-          "temperature": "17",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "2 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "15:00",
-          "temperature": "17",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "3 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "16:00",
-          "temperature": "17",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "3 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "17:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "3 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "18:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "3 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "19:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "3 級"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "20:00",
-          "temperature": "16",
-          "rain": "20%",
-          "description": "陰",
-          "wind": "3 級"
-        },
-        {
-          "date": "2027-01-02",
           "time": "21:00",
-          "temperature": "16",
-          "rain": "20%",
+          "temperature": "15",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-02",
           "time": "22:00",
-          "temperature": "16",
-          "rain": "20%",
+          "temperature": "15",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-02",
           "time": "23:00",
-          "temperature": "16",
-          "rain": "20%",
+          "temperature": "15",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "00:00",
-          "temperature": "16",
+          "temperature": "15",
           "rain": "10%",
           "description": "陰",
           "wind": "2 級"
@@ -3938,7 +3852,7 @@
         {
           "date": "2027-01-03",
           "time": "01:00",
-          "temperature": "16",
+          "temperature": "15",
           "rain": "10%",
           "description": "陰",
           "wind": "2 級"
@@ -3957,7 +3871,7 @@
           "temperature": "15",
           "rain": "10%",
           "description": "陰",
-          "wind": "4 級"
+          "wind": "2 級"
         },
         {
           "date": "2027-01-03",
@@ -3965,7 +3879,7 @@
           "temperature": "15",
           "rain": "10%",
           "description": "陰",
-          "wind": "4 級"
+          "wind": "2 級"
         },
         {
           "date": "2027-01-03",
@@ -3973,31 +3887,31 @@
           "temperature": "15",
           "rain": "10%",
           "description": "陰",
-          "wind": "4 級"
+          "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "06:00",
           "temperature": "15",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
-          "wind": "4 級"
+          "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "07:00",
           "temperature": "15",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
-          "wind": "4 級"
+          "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "08:00",
           "temperature": "15",
-          "rain": "20%",
+          "rain": "10%",
           "description": "陰",
-          "wind": "4 級"
+          "wind": "2 級"
         },
         {
           "date": "2027-01-03",
@@ -4005,45 +3919,101 @@
           "temperature": "16",
           "rain": "10%",
           "description": "陰",
-          "wind": "3 級"
+          "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "10:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "11:00",
           "temperature": "17",
           "rain": "10%",
           "description": "陰",
-          "wind": "3 級"
+          "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "12:00",
           "temperature": "17",
           "rain": "10%",
-          "description": "多雲",
-          "wind": "3 級"
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "13:00",
+          "temperature": "17",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:00",
+          "temperature": "17",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "15:00",
           "temperature": "17",
-          "rain": "20%",
-          "description": "多雲",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "16:00",
+          "temperature": "17",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "17:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "18:00",
-          "temperature": "17",
-          "rain": "20%",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:00",
+          "temperature": "16",
+          "rain": "10%",
+          "description": "陰",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "20:00",
+          "temperature": "16",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-03",
           "time": "21:00",
-          "temperature": "17",
-          "rain": "20%",
+          "temperature": "16",
+          "rain": "10%",
           "description": "陰",
           "wind": "2 級"
         },
@@ -4061,21 +4031,21 @@
           "temperature": "16",
           "rain": "10%",
           "description": "晴",
-          "wind": "3 級"
+          "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "06:00",
           "temperature": "16",
           "rain": "10%",
-          "description": "晴",
-          "wind": "3 級"
+          "description": "多雲",
+          "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "09:00",
           "temperature": "18",
-          "rain": "20%",
+          "rain": "10%",
           "description": "多雲",
           "wind": "2 級"
         },
@@ -4083,39 +4053,39 @@
           "date": "2027-01-04",
           "time": "12:00",
           "temperature": "20",
-          "rain": "30%",
-          "description": "短暫雨",
+          "rain": "10%",
+          "description": "晴",
           "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "15:00",
           "temperature": "20",
-          "rain": "30%",
-          "description": "短暫雨",
+          "rain": "20%",
+          "description": "晴",
           "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "18:00",
           "temperature": "19",
-          "rain": "30%",
-          "description": "短暫雨",
-          "wind": "3 級"
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "2 級"
         },
         {
           "date": "2027-01-04",
           "time": "21:00",
           "temperature": "18",
-          "rain": "30%",
-          "description": "短暫雨",
-          "wind": "3 級"
+          "rain": "20%",
+          "description": "陰",
+          "wind": "2 級"
         },
         {
           "date": "2027-01-05",
           "time": "00:00",
           "temperature": "18",
-          "rain": "50%",
+          "rain": "30%",
           "description": "短暫雨",
           "wind": "2 級"
         },
@@ -4123,33 +4093,84 @@
           "date": "2027-01-05",
           "time": "03:00",
           "temperature": "18",
-          "rain": "70%",
-          "description": "短暫雨",
+          "rain": "20%",
+          "description": "陰",
           "wind": "2 級"
         },
         {
           "date": "2027-01-05",
           "time": "06:00",
           "temperature": "17",
-          "rain": "60%",
+          "rain": "30%",
           "description": "短暫雨",
-          "wind": "3 級"
+          "wind": "2 級"
         },
         {
           "date": "2027-01-05",
           "time": "09:00",
           "temperature": "18",
-          "rain": "50%",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "3 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "12:00",
+          "temperature": "19",
+          "rain": "20%",
+          "description": "多雲",
+          "wind": "3 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "15:00",
+          "temperature": "19",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "2 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "18:00",
+          "temperature": "18",
+          "rain": "30%",
+          "description": "短暫雨",
+          "wind": "3 級"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "21:00",
+          "temperature": "18",
+          "rain": "40%",
           "description": "短暫雨",
           "wind": "3 級"
         }
       ]
     }
   },
-  "attemptedAt": "2027-01-02T02:06:38.591Z",
-  "errors": [],
+  "attemptedAt": "2027-01-02T12:56:28.095Z",
+  "errors": [
+    "2027-01-02 4514：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2027-01-02 306：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2027-01-02 4537：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2027-01-02 431：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2027-01-02 4543：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2027-01-02 hualien-taipei outbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2027-01-02 hualien-taipei inbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2027-01-02 hualien-luodong outbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2027-01-02 hualien-luodong inbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2027-01-03 4514：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2027-01-03 306：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2027-01-03 4537：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2027-01-03 431：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2027-01-03 4543：locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator('table').nth(1) to be visible\n",
+    "2027-01-03 hualien-taipei outbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2027-01-03 hualien-taipei inbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2027-01-03 hualien-luodong outbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n",
+    "2027-01-03 hualien-luodong inbound：locator.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('#startStation')\n"
+  ],
   "rail": {
     "text": "全線運行正常。",
-    "checkedAt": "2027-01-02T02:08:03.177Z"
+    "checkedAt": "2027-01-02T13:04:46.835Z"
   }
 }
